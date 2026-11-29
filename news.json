@@ -1,25 +1,61 @@
 {
-  "generated_at": "2026-11-27T21:54:50.571711+00:00",
+  "generated_at": "2026-11-29T00:27:27.349218+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 21,
+  "count": 16,
   "articles": [
     {
-      "title": "Why Cargolux Won Approval To Fly Boeing 747 Freighters To An Airport Most Flyers Have Never Heard Of",
-      "description": "On November 17, 2026, Uzbekistan's civil aviation authority granted Luxembourg-based Cargolux Airlines a permit to operate scheduled cargo flights to Navoi International Airpor t (NVI) with Boeing 747F freighters. The surprise is that a major widebody cargo carrier, operating a 30-aircraft fleet of…",
-      "url": "https://simpleflying.com/cargolux-approval-fly-boeing-747-freighters-airport-most-flyers-never-heard-of/",
+      "title": "How Much Do Boeing 767 Pilots Make In 2026?",
+      "description": "The Boeing 767 is unusual as it sits astride some classifications , depending on its variant. The aircraft was built as a narrower widebody to occupy a market segment above the very long Boeing 757 narrowbody airliner and below larger widebodies such as the Boeing 777. As discussed below, some…",
+      "url": "https://simpleflying.com/how-much-boeing-767-pilots-make-2026/",
       "source": "Simple Flying",
-      "author": "Jacob Johnson",
-      "published_at": "2026-11-27T21:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/cargolux-747-8f.png"
+      "author": "Aaron Spray",
+      "published_at": "2026-11-28T21:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795373053313.png"
     },
     {
-      "title": "Is Lufthansa Really Hiring 1,000 Pilots By 2033 While Cutting 1,000 Hub Jobs?",
-      "description": "Lufthansa has made headlines in recent weeks for multiple potential moves that would impact its workforce. On the one hand, proposed cuts could eat into its workforce at its two key hubs, Frankfurt Main Airport (FRA) and Munich Airport (MUC). On the other, an offer has been tabled that would…",
-      "url": "https://simpleflying.com/lufthansa-really-hiring-1000-pilots-2033-cutting-1000-hub-jobs/",
+      "title": "Delta Air Lines Airbus A319 Aborts Landing After 5.2 Magnitude Earthquake Jolts LAX",
+      "description": "An earthquake struck off the coast of Southern California on Saturday morning, sending shakes throughout one of the country's busiest airports , Los Angeles International Airport (LAX). The magnitude 5.2 earthquake struck the airport and prompted air traffic controllers to instruct an incoming…",
+      "url": "https://simpleflying.com/delta-air-lines-airbus-a319-aborts-landing-52-magnitude-earthquake-jolts-lax/",
       "source": "Simple Flying",
-      "author": "Josh Lamb",
-      "published_at": "2026-11-27T20:01:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/lufthansa-airbus-a320-200.png"
+      "author": "Aaron Bailey",
+      "published_at": "2026-11-28T20:32:00Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/delta-airbus-a319-100.jpg"
+    },
+    {
+      "title": "American Airlines Is Backtracking On 32 Airbus A319s It Just Stripped Seatback Screens From",
+      "description": "American Airlines is preparing to reverse one of its most visible cabin decisions. After years of moving away from seatback entertainment in favor of passengers’ personal devices, the airline plans to restore screens at every seat across its narrowbody fleet. The change comes as 32 legacy Airbus…",
+      "url": "https://simpleflying.com/american-airlines-backtracking-32-airbus-a319s-stripped-seatback-screens/",
+      "source": "Simple Flying",
+      "author": "Emma Kraeger",
+      "published_at": "2026-11-28T20:01:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/american-airlines-is-backtracking-on-32-airbus-a319s-it-just-stripped-seatback-screens-from-1.jpg"
+    },
+    {
+      "title": "Report: A Quarter Of The US’ Excessive Tarmac Delays Come From New York Metro Airports",
+      "description": "Patience is required if you plan to travel through two of New York 's busiest airports , with federal data identifying that flights to and from New York City accounted for up to a quarter of all reported apron flight delays lasting more than three hours. Congested airspace in New York, and recent…",
+      "url": "https://simpleflying.com/quarter-us-excessive-tarmac-delays-new-york-metro-airports-report/",
+      "source": "Simple Flying",
+      "author": "Aaron Bailey",
+      "published_at": "2026-11-28T19:55:12Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/united-airlines-aircraft-at-newark.jpg"
+    },
+    {
+      "title": "Here's How 10-Abreast Seating Feels On The Airbus A380's Main Deck",
+      "description": "The Airbus A380 offers an interesting experience for passengers. On one hand, it's the largest commercial airliner ever built, which means that the cabin is wider and the ceilings are higher than on other aircraft types. At the same time, economy passengers on the main deck are seated in a…",
+      "url": "https://simpleflying.com/how-10-abreast-seating-feels-airbus-a380-main-deck/",
+      "source": "Simple Flying",
+      "author": "Daniel S Osipov",
+      "published_at": "2026-11-28T18:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795115460209.jpg"
+    },
+    {
+      "title": "FAA Proposes AD Affecting 734 U.S.-Registered Bombardier Jets",
+      "description": "The FAA on Friday proposed a new airworthiness directive (AD) to address an unsafe condition affecting 734 U.S.-registered Bombardier business jets. The notice of proposed rulemaking (NPRM) follows an AD from Transport Canada that took effect in April. The latter was prompted by a report of…",
+      "url": "https://www.flyingmag.com/faa-proposed-ad-734-us-bombardier-business-jets/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-11-28T14:00:00Z",
+      "image": null
     },
     {
       "title": "Leonardo Drops Hint of New Agusta-Branded Helicopter",
@@ -29,42 +65,6 @@
       "author": "Jack Daleo",
       "published_at": "2026-11-27T20:00:00Z",
       "image": null
-    },
-    {
-      "title": "The Engineering Tricks Boeing Had To Come Up With To Fit Bigger Fans Under A 1960s Wing",
-      "description": "During the 1960s, Boeing introduced several aircraft that would transform commercial aviation, including the 727, 737, and 747. The Boeing 737 , which made its first flight in April 1967, was designed for short-haul operations and would eventually become one of the best-selling commercial aircraft…",
-      "url": "https://simpleflying.com/engineering-tricks-boeing-come-up-with-fit-bigger-fans-1960s-wing/",
-      "source": "Simple Flying",
-      "author": "Viviana Tarnowska",
-      "published_at": "2026-11-27T19:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795371265874.png"
-    },
-    {
-      "title": "5 Airlines Flying Rolls-Royce Trent 1000 Boeing 787s In 2026, Yet 3 Are Moving New Deliveries To GEnx",
-      "description": "The Boeing 787 Dreamliner is central to several major airlines’ long-haul fleets, with Rolls-Royce's Trent 1000 serving as one of its two available engine options. However, the relationship between the engine manufacturer and major customers has changed over the years. The biggest fleets are not…",
-      "url": "https://simpleflying.com/5-airlines-flying-rolls-royce-trent-1000-boeing-787s-2026-3-moving-new-deliveries-genx/",
-      "source": "Simple Flying",
-      "author": "Christian P. Martin",
-      "published_at": "2026-11-27T18:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/main-image.jpg"
-    },
-    {
-      "title": "Alaska Airlines Working With Multiple Agencies To Reduce Law Enforcement After ICE Arrests",
-      "description": "Dozens of airport workers at Seattle-Tacoma International Airport (SEA) marched to Alaska Airlines headquarters on Tuesday, demanding the carrier call for US Immigration and Customs Enforcement (ICE) to be removed from the airport. This comes as the employees and airport workers demand greater…",
-      "url": "https://simpleflying.com/alaska-airlines-working-multiple-agencies-reduce-law-enforcement-ice-arrests/",
-      "source": "Simple Flying",
-      "author": "Aaron Bailey",
-      "published_at": "2026-11-27T18:00:10Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/aircraft-at-gate-at-seattle-airport.jpg"
-    },
-    {
-      "title": "Here's What Airline Maintenance Technicians Really Earn In 2026",
-      "description": "Airline maintenance technicians are among the best-paid workers in the skilled trades. At several of the largest US airlines, base pay at the top of the scale now passes $60 an hour, before premiums for licenses, shift work, and seniority are added. That puts experienced airline technicians well…",
-      "url": "https://simpleflying.com/airline-maintenance-technicians-really-earn-2026/",
-      "source": "Simple Flying",
-      "author": "Brandon Shaw",
-      "published_at": "2026-11-27T17:01:20Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795115254464.jpg"
     },
     {
       "title": "Woman Killed By Spinning Propeller at Alaska Airport",
@@ -103,24 +103,6 @@
       "image": "https://www.youtube.com/embed/Y8e1-AtYrGU"
     },
     {
-      "title": "Norse Atlantic Files For Bankruptcy After Lessors Terminate Leases On Its 12 Boeing 787s",
-      "description": "Norse Atlantic Airways' Norwegian operating subsidiary is filing for bankruptcy after the airline failed to secure sufficient emergency financing. The announcement came earlier today, just hours after the carrier confirmed that it had received lease termination notices covering all 12 of its Boeing…",
-      "url": "https://simpleflying.com/norse-atlantic-files-bankruptcy-boeing-787/",
-      "source": "Simple Flying",
-      "author": "Paul Hartley",
-      "published_at": "2026-11-27T16:09:15Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/norse_787_cleaned_1920x1080.jpg"
-    },
-    {
-      "title": "How Munich Airport Clears A Runway Of Snow In Just 30 Minutes With 175 Vehicles",
-      "description": "With 170 vehicles and 540 personnel available for winter operations, Munich Airport (MUC) is equipped to clear each runway of snow within 30 minutes. These crews remain on standby around the clock from early November to mid-April, covering the months with the highest risk of heavy snow.",
-      "url": "https://simpleflying.com/munich-airport-winter-snow-clearing-175-vehicles/",
-      "source": "Simple Flying",
-      "author": "Louis Hardiman",
-      "published_at": "2026-11-27T16:07:34Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/_atf2694-enhanced-1795794400624.jpg"
-    },
-    {
       "title": "The Ultimate Pilot Holiday Gift Guide 2026",
       "description": "From hours logged in the cockpit to adventures beyond the airport, FLYING’s holiday gift guide has something for every kind of pilot and every stage of the aviation journey. This year’s picks span travel gear, training tools, hangar equipment, lifestyle gifts, and finds for the next generation of…",
       "url": "https://www.flyingmag.com/the-ultimate-pilot-holiday-gift-guide-2027/",
@@ -148,15 +130,6 @@
       "image": null
     },
     {
-      "title": "FAA Issues AD Affecting 152 U.S.-Registered Bell 429 Helicopters",
-      "description": "The FAA on Tuesday issued a new airworthiness directive (AD) covering an estimated 152 U.S.-registered Bell 429 twin-engine helicopters to address an unsafe condition with the tail rotor pitch link assembly on certain models. If unaddressed, the condition could lead to a loss of control, the agency…",
-      "url": "https://www.flyingmag.com/faa-issues-ad-for-152-us-bell-429-helicopters/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-11-25T19:00:00Z",
-      "image": null
-    },
-    {
       "title": "FAA lifts Centennial Airport operations restrictions",
       "description": "The FAA has approved a plan to mitigate safety concerns that prompted the agency to prohibit parallel runway departures, most pattern work, and touch-and-goes at Centennial Airport near Denver for nearly two months.",
       "url": "https://www.aopa.org/news-and-media/all-news/2026/november/23/faa-lifts-centennial-airport-operations-restrictions?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
@@ -172,24 +145,6 @@
       "source": "AOPA",
       "author": null,
       "published_at": "2026-11-24T01:36:52Z",
-      "image": null
-    },
-    {
-      "title": "Experience matters in aviation insurance",
-      "description": "Owning and flying an aircraft comes with plenty of decisions you look forward to making. Choosing aviation insurance probably isn't high on that list. But the broker you choose can make a meaningful difference in how well your aircraft, your liability exposures, and your financial investment are…",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/november/20/experience-matters-in-aviation-insurance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-      "source": "AOPA",
-      "author": null,
-      "published_at": "2026-11-21T04:05:00Z",
-      "image": null
-    },
-    {
-      "title": "Personalized gifts for pilots",
-      "description": "Whether you are celebrating a birthday, a milestone, or a holiday, personalized aviation-themed gifts will remind the pilots in your life of the special moments, accomplishments, and flights they’ve experienced.",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/november/20/personalized-gifts-for-pilots?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-      "source": "AOPA",
-      "author": null,
-      "published_at": "2026-11-20T23:20:34Z",
       "image": null
     }
   ]
