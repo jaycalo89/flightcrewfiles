@@ -1,52 +1,88 @@
 {
-  "generated_at": "2026-11-29T00:27:27.349218+00:00",
+  "generated_at": "2026-11-29T22:55:48.204213+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 16,
+  "count": 20,
   "articles": [
     {
-      "title": "How Much Do Boeing 767 Pilots Make In 2026?",
-      "description": "The Boeing 767 is unusual as it sits astride some classifications , depending on its variant. The aircraft was built as a narrower widebody to occupy a market segment above the very long Boeing 757 narrowbody airliner and below larger widebodies such as the Boeing 777. As discussed below, some…",
-      "url": "https://simpleflying.com/how-much-boeing-767-pilots-make-2026/",
+      "title": "Delta Air Lines Scrambles For Pilot Substitutes After 3 Declare Themselves Too Fatigued To Fly",
+      "description": "Three Delta Air Lines first officers declared themselves too fatigued to continue flying within hours, forcing the airline to arrange for replacement crews during one of the busiest travel weeks of the year. The incidents involved pilots on three separate Delta Airbus narrowbody aircraft and…",
+      "url": "https://simpleflying.com/delta-air-lines-scrambles-pilot-substitutes3-declare-themselves-too-fatigued-fly/",
       "source": "Simple Flying",
-      "author": "Aaron Spray",
-      "published_at": "2026-11-28T21:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795373053313.png"
+      "author": "Jasper Yu-Dawidowicz",
+      "published_at": "2026-11-29T22:33:05Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2546012999_cropped-enhanced_cropped.jpg"
     },
     {
-      "title": "Delta Air Lines Airbus A319 Aborts Landing After 5.2 Magnitude Earthquake Jolts LAX",
-      "description": "An earthquake struck off the coast of Southern California on Saturday morning, sending shakes throughout one of the country's busiest airports , Los Angeles International Airport (LAX). The magnitude 5.2 earthquake struck the airport and prompted air traffic controllers to instruct an incoming…",
-      "url": "https://simpleflying.com/delta-air-lines-airbus-a319-aborts-landing-52-magnitude-earthquake-jolts-lax/",
-      "source": "Simple Flying",
-      "author": "Aaron Bailey",
-      "published_at": "2026-11-28T20:32:00Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/delta-airbus-a319-100.jpg"
-    },
-    {
-      "title": "American Airlines Is Backtracking On 32 Airbus A319s It Just Stripped Seatback Screens From",
-      "description": "American Airlines is preparing to reverse one of its most visible cabin decisions. After years of moving away from seatback entertainment in favor of passengers’ personal devices, the airline plans to restore screens at every seat across its narrowbody fleet. The change comes as 32 legacy Airbus…",
-      "url": "https://simpleflying.com/american-airlines-backtracking-32-airbus-a319s-stripped-seatback-screens/",
+      "title": "The Boeing 737 Still Boasts A Mid-1950s Cabin Design That Was Made For A Quadjet",
+      "description": "The Boeing 737 MAX can carry up to 230 passengers, burn less fuel than earlier generations and incorporate technology developed long after the first jetliners entered service. Yet its basic fuselage design traces back to a decision Boeing made while developing a much larger aircraft in the 1950s.…",
+      "url": "https://simpleflying.com/the-boeing-737-still-boasts-a-mid-1950s-cabin-design-that-was-made-for-a-quadjet/",
       "source": "Simple Flying",
       "author": "Emma Kraeger",
-      "published_at": "2026-11-28T20:01:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/american-airlines-is-backtracking-on-32-airbus-a319s-it-just-stripped-seatback-screens-from-1.jpg"
+      "published_at": "2026-11-29T22:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/quadjet.png"
     },
     {
-      "title": "Report: A Quarter Of The US’ Excessive Tarmac Delays Come From New York Metro Airports",
-      "description": "Patience is required if you plan to travel through two of New York 's busiest airports , with federal data identifying that flights to and from New York City accounted for up to a quarter of all reported apron flight delays lasting more than three hours. Congested airspace in New York, and recent…",
-      "url": "https://simpleflying.com/quarter-us-excessive-tarmac-delays-new-york-metro-airports-report/",
+      "title": "Major US Airlines Are On Pace To Hire 8,000 Pilots In 2026, Nearly Double 2025's Total",
+      "description": "In 2025, it seemed as if the post-pandemic pilot hiring boom was going to end. Annual data from the Federal Aviation Administration (FAA) has proven that perception to be the opposite of reality. Through the end of June, the number of Airline Transport Pilot Multi-Engine Land certificates issued…",
+      "url": "https://simpleflying.com/major-us-airlines-pace-hire-8000-pilots-2026-nearly-double-2025-goal/",
       "source": "Simple Flying",
-      "author": "Aaron Bailey",
-      "published_at": "2026-11-28T19:55:12Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/united-airlines-aircraft-at-newark.jpg"
+      "author": "Luke Diaz",
+      "published_at": "2026-11-29T21:00:17Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/major-us-airlines-are-on-pace.png"
     },
     {
-      "title": "Here's How 10-Abreast Seating Feels On The Airbus A380's Main Deck",
-      "description": "The Airbus A380 offers an interesting experience for passengers. On one hand, it's the largest commercial airliner ever built, which means that the cabin is wider and the ceilings are higher than on other aircraft types. At the same time, economy passengers on the main deck are seated in a…",
-      "url": "https://simpleflying.com/how-10-abreast-seating-feels-airbus-a380-main-deck/",
+      "title": "Allegiant Air Cancels All Flights To USA's 3rd-Largest City: See Map Now",
+      "description": "Airlines routinely adjust their networks, and ultra-low-cost carriers such as Allegiant Air frequently add and drop routes and airports. Simple Flying recently analyzed the airline’s network and found that it has dropped around 34 airports over the past decade . During that period, it has withdrawn…",
+      "url": "https://simpleflying.com/allegiant-air-cancels-all-flights-usa-3rd-largest-city/",
       "source": "Simple Flying",
-      "author": "Daniel S Osipov",
-      "published_at": "2026-11-28T18:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795115460209.jpg"
+      "author": "Prachi Patel",
+      "published_at": "2026-11-29T20:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2472143647-1-_cropped.jpg"
+    },
+    {
+      "title": "The Aircraft Replacing Airbus A319s At Delta Air Lines & United Airlines",
+      "description": "The Airbus A319 is gradually losing its place in the fleets of two of America's largest airlines, but no single aircraft is waiting in the wings to take its place. Delta Air Lines is splitting the A319's role between the 130-seat A220-300 and the much larger A321neo, while United Airlines is…",
+      "url": "https://simpleflying.com/the-aircraft-replacing-airbus-a319s-at-delta-united/",
+      "source": "Simple Flying",
+      "author": "Emma Kraeger",
+      "published_at": "2026-11-29T20:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/replacing-a319s.png"
+    },
+    {
+      "title": "Why Avelo Airlines Is Abandoning Single-Fleet Simplicity To Fly 140-Seat Embraer E2s With No Middle Seat",
+      "description": "Avelo Airlines built its early network around a straightforward formula: one aircraft family, one basic operating model, and enough seats to make low-cost point-to-point flying work. Now, the airline is preparing to complicate that formula with an aircraft smaller than its Boeing 737s, with no…",
+      "url": "https://simpleflying.com/why-avelo-airlines-abandoning-single-fleet-simplicity-fly-140-seat-embraer-e2-no-middle-seat/",
+      "source": "Simple Flying",
+      "author": "Emma Kraeger",
+      "published_at": "2026-11-29T19:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/avelo-airlines.png"
+    },
+    {
+      "title": "The New Long-Haul Routes US Airlines Launched In 2026",
+      "description": "A Mediterranean island, Croatia's Adriatic coastline, and Portugal's second-largest city might not be the first destinations that come to mind when thinking about America's biggest international airlines. Yet in 2026, these places became part of a growing network of nonstop flights from the US,…",
+      "url": "https://simpleflying.com/new-long-haul-routes-us-airlines-launched-2026/",
+      "source": "Simple Flying",
+      "author": "Emma Kraeger",
+      "published_at": "2026-11-29T18:01:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/new.png"
+    },
+    {
+      "title": "How The Best-Selling Piston Plane Changed Private Flying",
+      "description": "The Cirrus SR22 has taken general aviation to new heights of performance and safety since it was introduced in 2001 as a successor to its previous SR20 design. The newer variant of the single-engine propeller plane features some of the best technology in its market segment, which has made it one of…",
+      "url": "https://simpleflying.com/how-best-selling-piston-plane-change-private-flying/",
+      "source": "Simple Flying",
+      "author": "Luke Diaz",
+      "published_at": "2026-11-29T17:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/best-selling-piston-plane.png"
+    },
+    {
+      "title": "The Aircraft Replacing Delta Air Lines' Airbus A330-200s",
+      "description": "Delta Air Lines has not published a fixed retirement date for its 11 Airbus A330-200s , which average roughly 21 years of age, meaning no single overnight replacement jet will swap them out one-for-one. Instead, the carrier is lining up a multi-aircraft widebody transition led by the Airbus…",
+      "url": "https://simpleflying.com/aircraft-replacing-delta-airbus-a330-200s/",
+      "source": "Simple Flying",
+      "author": "Jacob Johnson",
+      "published_at": "2026-11-29T16:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/aircraft-delta-air-lines.png"
     },
     {
       "title": "FAA Proposes AD Affecting 734 U.S.-Registered Bombardier Jets",
