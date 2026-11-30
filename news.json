@@ -1,88 +1,61 @@
 {
-  "generated_at": "2026-11-29T22:55:48.204213+00:00",
+  "generated_at": "2026-11-30T15:10:29.955707+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 20,
+  "count": 16,
   "articles": [
     {
-      "title": "Delta Air Lines Scrambles For Pilot Substitutes After 3 Declare Themselves Too Fatigued To Fly",
-      "description": "Three Delta Air Lines first officers declared themselves too fatigued to continue flying within hours, forcing the airline to arrange for replacement crews during one of the busiest travel weeks of the year. The incidents involved pilots on three separate Delta Airbus narrowbody aircraft and…",
-      "url": "https://simpleflying.com/delta-air-lines-scrambles-pilot-substitutes3-declare-themselves-too-fatigued-fly/",
+      "title": "How London Heathrow Moves 83 Million Passengers A Year On Just 2 Runways",
+      "description": "Not only is London Heathrow Airport (LHR) operating at near-maximum aircraft movements and handling around 84 million passengers annually, but it is also planning to increase that number with just two runways. By 2031, Heathrow anticipates it could manage as many as 92 million passengers with the…",
+      "url": "https://simpleflying.com/london-heathrow-moves-83-million-passengers-year-2-runways/",
       "source": "Simple Flying",
-      "author": "Jasper Yu-Dawidowicz",
-      "published_at": "2026-11-29T22:33:05Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2546012999_cropped-enhanced_cropped.jpg"
+      "author": "Aaron Spray",
+      "published_at": "2026-11-30T15:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795907302770.png"
     },
     {
-      "title": "The Boeing 737 Still Boasts A Mid-1950s Cabin Design That Was Made For A Quadjet",
-      "description": "The Boeing 737 MAX can carry up to 230 passengers, burn less fuel than earlier generations and incorporate technology developed long after the first jetliners entered service. Yet its basic fuselage design traces back to a decision Boeing made while developing a much larger aircraft in the 1950s.…",
-      "url": "https://simpleflying.com/the-boeing-737-still-boasts-a-mid-1950s-cabin-design-that-was-made-for-a-quadjet/",
+      "title": "SAS Cancels All Flights To 7 Destinations: See Full List Now",
+      "description": "SAS is collectively the largest operator in Denmark, Norway, and Sweden. OAG data shows that the carrier has 31% of all flights touching Scandinavia. It is particularly dominant in Denmark (50%), as Copenhagen is its primary hub. It has been increasingly focusing on that hub at the expense of Oslo…",
+      "url": "https://simpleflying.com/sas-cancels-all-flights-to-7-destinations/",
       "source": "Simple Flying",
-      "author": "Emma Kraeger",
-      "published_at": "2026-11-29T22:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/quadjet.png"
+      "author": "James Pearson",
+      "published_at": "2026-11-30T12:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1920px-se-rur_a320neo_sas_arn_02-1.jpg"
     },
     {
-      "title": "Major US Airlines Are On Pace To Hire 8,000 Pilots In 2026, Nearly Double 2025's Total",
-      "description": "In 2025, it seemed as if the post-pandemic pilot hiring boom was going to end. Annual data from the Federal Aviation Administration (FAA) has proven that perception to be the opposite of reality. Through the end of June, the number of Airline Transport Pilot Multi-Engine Land certificates issued…",
-      "url": "https://simpleflying.com/major-us-airlines-pace-hire-8000-pilots-2026-nearly-double-2025-goal/",
+      "title": "The Real Reason Emirates Has Ordered More Boeing 777Xs Than Any Other Airline",
+      "description": "No airline has bet more heavily on the Boeing 777X than Emirates. The Dubai-based carrier has placed three separate orders for the type since it was launched in 2013, and its commitment now stands at 270 aircraft, more than twice that of any other customer. That loyalty has held even as the program…",
+      "url": "https://simpleflying.com/real-reason-emirates-ordered-more-boeing-777xs-any-other-airline/",
       "source": "Simple Flying",
-      "author": "Luke Diaz",
-      "published_at": "2026-11-29T21:00:17Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/major-us-airlines-are-on-pace.png"
+      "author": "Brandon Shaw",
+      "published_at": "2026-11-30T09:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795790642104.jpg"
     },
     {
-      "title": "Allegiant Air Cancels All Flights To USA's 3rd-Largest City: See Map Now",
-      "description": "Airlines routinely adjust their networks, and ultra-low-cost carriers such as Allegiant Air frequently add and drop routes and airports. Simple Flying recently analyzed the airline’s network and found that it has dropped around 34 airports over the past decade . During that period, it has withdrawn…",
-      "url": "https://simpleflying.com/allegiant-air-cancels-all-flights-usa-3rd-largest-city/",
+      "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
+      "description": "This article was updated on Monday, November 30, 2026, to include updates on the Boeing 787 involved and replacement flight details. It was originally published on Sunday, November 29, 2026.",
+      "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
       "source": "Simple Flying",
-      "author": "Prachi Patel",
-      "published_at": "2026-11-29T20:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2472143647-1-_cropped.jpg"
+      "author": "Aaron Bailey",
+      "published_at": "2026-11-30T08:08:35Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/qantas-boeing-787-9-on-approach.jpg"
     },
     {
-      "title": "The Aircraft Replacing Airbus A319s At Delta Air Lines & United Airlines",
-      "description": "The Airbus A319 is gradually losing its place in the fleets of two of America's largest airlines, but no single aircraft is waiting in the wings to take its place. Delta Air Lines is splitting the A319's role between the 130-seat A220-300 and the much larger A321neo, while United Airlines is…",
-      "url": "https://simpleflying.com/the-aircraft-replacing-airbus-a319s-at-delta-united/",
+      "title": "Jetstar Airways Axes 8-Hour Nonstop Route From Australia: See Map Now",
+      "description": "Australian low-cost carrier Jetstar will end its nonstop flights between Melbourne Airport (MEL) and Singapore Changi Airport (SIN) next year, with the final flight scheduled to depart Melbourne on July 30, 2027. The roughly eight-hour route has been part of Jetstar's network since 2010 and is…",
+      "url": "https://simpleflying.com/jetstar-axes-8-hour-nonstop-route-from-australia/",
       "source": "Simple Flying",
-      "author": "Emma Kraeger",
-      "published_at": "2026-11-29T20:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/replacing-a319s.png"
+      "author": "Luke Bodell",
+      "published_at": "2026-11-30T07:59:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/jetstar-boeing-787-8-flying-into-melbourne.jpg"
     },
     {
-      "title": "Why Avelo Airlines Is Abandoning Single-Fleet Simplicity To Fly 140-Seat Embraer E2s With No Middle Seat",
-      "description": "Avelo Airlines built its early network around a straightforward formula: one aircraft family, one basic operating model, and enough seats to make low-cost point-to-point flying work. Now, the airline is preparing to complicate that formula with an aircraft smaller than its Boeing 737s, with no…",
-      "url": "https://simpleflying.com/why-avelo-airlines-abandoning-single-fleet-simplicity-fly-140-seat-embraer-e2-no-middle-seat/",
+      "title": "Here's How Much London Heathrow Charges Airlines To Land A Boeing 777",
+      "description": "Landing a Boeing 777 at London Heathrow (LHR) might sound easy: an airline brings a large aircraft onto the runway, uses the airport ’s facilities, and pays a landing fee. But Heathrow’s 2026 charging system makes that mental picture misleading. Aircraft movement is only one part of the bill, while…",
+      "url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
       "source": "Simple Flying",
-      "author": "Emma Kraeger",
-      "published_at": "2026-11-29T19:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/avelo-airlines.png"
-    },
-    {
-      "title": "The New Long-Haul Routes US Airlines Launched In 2026",
-      "description": "A Mediterranean island, Croatia's Adriatic coastline, and Portugal's second-largest city might not be the first destinations that come to mind when thinking about America's biggest international airlines. Yet in 2026, these places became part of a growing network of nonstop flights from the US,…",
-      "url": "https://simpleflying.com/new-long-haul-routes-us-airlines-launched-2026/",
-      "source": "Simple Flying",
-      "author": "Emma Kraeger",
-      "published_at": "2026-11-29T18:01:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/new.png"
-    },
-    {
-      "title": "How The Best-Selling Piston Plane Changed Private Flying",
-      "description": "The Cirrus SR22 has taken general aviation to new heights of performance and safety since it was introduced in 2001 as a successor to its previous SR20 design. The newer variant of the single-engine propeller plane features some of the best technology in its market segment, which has made it one of…",
-      "url": "https://simpleflying.com/how-best-selling-piston-plane-change-private-flying/",
-      "source": "Simple Flying",
-      "author": "Luke Diaz",
-      "published_at": "2026-11-29T17:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/best-selling-piston-plane.png"
-    },
-    {
-      "title": "The Aircraft Replacing Delta Air Lines' Airbus A330-200s",
-      "description": "Delta Air Lines has not published a fixed retirement date for its 11 Airbus A330-200s , which average roughly 21 years of age, meaning no single overnight replacement jet will swap them out one-for-one. Instead, the carrier is lining up a multi-aircraft widebody transition led by the Airbus…",
-      "url": "https://simpleflying.com/aircraft-replacing-delta-airbus-a330-200s/",
-      "source": "Simple Flying",
-      "author": "Jacob Johnson",
-      "published_at": "2026-11-29T16:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/aircraft-delta-air-lines.png"
+      "author": "Antonio Di Trapani",
+      "published_at": "2026-11-30T06:00:17Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795909031894.png"
     },
     {
       "title": "FAA Proposes AD Affecting 734 U.S.-Registered Bombardier Jets",
@@ -131,7 +104,7 @@
     },
     {
       "title": "‘Aviation Start’ Episode 8 Maps the Path From Enlisted Mechanic to Vice President of Maintenance",
-      "description": "The eighth episode of Aviation Start, FLYING’s career-focused video podcast hosted by Jamail Larkins, was recorded live at the 2026 NBAA Business Aviation Convention and Exhibition in Las Vegas, and it takes on the job Larkins calls the most in-demand in the aviation ecosystem: aircraft…",
+      "description": "The eighth episode of Aviation Start , FLYING’s career-focused video podcast hosted by Jamail Larkins, was recorded live at the 2026 NBAA Business Aviation Convention and Exhibition in Las Vegas, and it takes on the job Larkins calls the most in-demand in the aviation ecosystem: aircraft…",
       "url": "https://www.flyingmag.com/aviation-start-episode-8-maps-the-path-from-enlisted-mechanic-to-vice-president-of-maintenance/",
       "source": "Flying Magazine",
       "author": "FLYING Staff",
@@ -155,15 +128,6 @@
       "author": "Jonathan Welsh",
       "published_at": "2026-11-26T14:00:00Z",
       "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/20261125_130719.jpg?w=1024"
-    },
-    {
-      "title": "Embraer Responds to Proposed 10% Duty on Brazilian Aircraft",
-      "description": "Embraer said Tuesday that it is analyzing a 10 percent duty on finished aircraft from Brazil proposed by President Donald Trump’s administration, a measure that could potentially have significant effects on the manufacturer’s business. Aircraft are currently exempt from a 25 percent tariff on…",
-      "url": "https://www.flyingmag.com/embraer-proposed-10-percent-aircraft-tariff/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-11-25T20:00:00Z",
-      "image": null
     },
     {
       "title": "FAA lifts Centennial Airport operations restrictions",
