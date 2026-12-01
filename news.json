@@ -1,150 +1,132 @@
 {
-  "generated_at": "2026-11-30T15:10:29.955707+00:00",
+  "generated_at": "2026-12-01T19:27:41.182163+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 16,
+  "count": 14,
   "articles": [
     {
-      "title": "How London Heathrow Moves 83 Million Passengers A Year On Just 2 Runways",
-      "description": "Not only is London Heathrow Airport (LHR) operating at near-maximum aircraft movements and handling around 84 million passengers annually, but it is also planning to increase that number with just two runways. By 2031, Heathrow anticipates it could manage as many as 92 million passengers with the…",
-      "url": "https://simpleflying.com/london-heathrow-moves-83-million-passengers-year-2-runways/",
+      "title": "Not Again: Santiago-Bound Qantas Boeing 787 Flies 6.5 Hours To Nowhere For 2nd Time In 4 Days",
+      "description": "A Qantas Boeing 787-9 Dreamliner operating flight QF27 from Sydney Kingsford Smith Airport (SYD) to Santiago Arturo Merino Benítez Airport (SCL), Chile, returned to Australia on December 1 after a mechanical issue forced the aircraft to abandon its transpacific journey. The aircraft, registered as…",
+      "url": "https://simpleflying.com/qantas-boeing-787-santiago-flight-to-nowhere-2nd-time-4-days/",
       "source": "Simple Flying",
-      "author": "Aaron Spray",
-      "published_at": "2026-11-30T15:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795907302770.png"
+      "author": "Victoria Agronsky",
+      "published_at": "2026-12-01T19:07:52Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2640424999_cropped.jpg"
     },
     {
-      "title": "SAS Cancels All Flights To 7 Destinations: See Full List Now",
-      "description": "SAS is collectively the largest operator in Denmark, Norway, and Sweden. OAG data shows that the carrier has 31% of all flights touching Scandinavia. It is particularly dominant in Denmark (50%), as Copenhagen is its primary hub. It has been increasingly focusing on that hub at the expense of Oslo…",
-      "url": "https://simpleflying.com/sas-cancels-all-flights-to-7-destinations/",
+      "title": "Delta Air Lines Unveils Shortest Transatlantic Flights In 6 Years: See Map Now",
+      "description": "In 2027, more than 50 scheduled passenger airlines will operate transatlantic flights from the USA. With an average of 87 daily departures, Delta Air Lines will be the second-largest operator in this sense, after United Airlines.",
+      "url": "https://simpleflying.com/delta-air-lines-unveils-shortest-transatlantic-flights-for-6-years/",
       "source": "Simple Flying",
       "author": "James Pearson",
-      "published_at": "2026-11-30T12:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1920px-se-rur_a320neo_sas_arn_02-1.jpg"
+      "published_at": "2026-12-01T19:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/delta-air-lines-boeing-757-1.png"
     },
     {
-      "title": "The Real Reason Emirates Has Ordered More Boeing 777Xs Than Any Other Airline",
-      "description": "No airline has bet more heavily on the Boeing 777X than Emirates. The Dubai-based carrier has placed three separate orders for the type since it was launched in 2013, and its commitment now stands at 270 aircraft, more than twice that of any other customer. That loyalty has held even as the program…",
-      "url": "https://simpleflying.com/real-reason-emirates-ordered-more-boeing-777xs-any-other-airline/",
+      "title": "5 Airlines With The World's Best Business Class Seats For Transpacific Flights",
+      "description": "Transpacific flights are among the longest commercial journeys in the world, often stretching well beyond twelve hours and pushing both passengers and aircraft to their limits. In this environment, business class is no longer just about reclining seats and upgraded meals, but rather about creating…",
+      "url": "https://simpleflying.com/5-airlines-with-worlds-best-business-class-seats-for-transpacific-flights/",
       "source": "Simple Flying",
-      "author": "Brandon Shaw",
-      "published_at": "2026-11-30T09:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795790642104.jpg"
+      "author": "Steven Walker",
+      "published_at": "2026-12-01T18:31:20Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/5-airlines-with-the-world-s-best-business-class-seats-for-transpacific-flights.jpg"
     },
     {
-      "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
-      "description": "This article was updated on Monday, November 30, 2026, to include updates on the Boeing 787 involved and replacement flight details. It was originally published on Sunday, November 29, 2026.",
-      "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
+      "title": "Breaking: Boeing Lands First US 777X Order",
+      "description": "Last Updated: 1:52 PM EST Dec 1, 2026 by Aaron Bailey.",
+      "url": "https://simpleflying.com/boeing-lands-first-us-777x-order/",
       "source": "Simple Flying",
-      "author": "Aaron Bailey",
-      "published_at": "2026-11-30T08:08:35Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/qantas-boeing-787-9-on-approach.jpg"
+      "author": "Tom Boon",
+      "published_at": "2026-12-01T17:45:36Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/breaking-news.jpg"
     },
     {
-      "title": "Jetstar Airways Axes 8-Hour Nonstop Route From Australia: See Map Now",
-      "description": "Australian low-cost carrier Jetstar will end its nonstop flights between Melbourne Airport (MEL) and Singapore Changi Airport (SIN) next year, with the final flight scheduled to depart Melbourne on July 30, 2027. The roughly eight-hour route has been part of Jetstar's network since 2010 and is…",
-      "url": "https://simpleflying.com/jetstar-axes-8-hour-nonstop-route-from-australia/",
+      "title": "Air Transat Cancels All Flights To 3 European Destinations: See Full List Now",
+      "description": "Air Transat is the fourth-largest international operator in Canada. In 2026, Cirium Diio data shows that the leisure airline has an average of 33 daily departures beyond the country's border, varying from as few as 14 to as many as 50. Only Air Canada, WestJet, and Porter have more.",
+      "url": "https://simpleflying.com/air-transat-cancels-all-flights-to-3-european-destinations/",
       "source": "Simple Flying",
-      "author": "Luke Bodell",
-      "published_at": "2026-11-30T07:59:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/jetstar-boeing-787-8-flying-into-melbourne.jpg"
+      "author": "James Pearson",
+      "published_at": "2026-12-01T17:01:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/797-air-transat-airbus-a330-ross-howey-photo-_-shutterstock.jpg"
     },
     {
-      "title": "Here's How Much London Heathrow Charges Airlines To Land A Boeing 777",
-      "description": "Landing a Boeing 777 at London Heathrow (LHR) might sound easy: an airline brings a large aircraft onto the runway, uses the airport ’s facilities, and pays a landing fee. But Heathrow’s 2026 charging system makes that mental picture misleading. Aircraft movement is only one part of the bill, while…",
-      "url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
+      "title": "Why Alaska Airlines Dropped \"Proudly All Boeing\" Even Though Airbus Jets Don't Wear Its Livery",
+      "description": "The nose of nearly every mainline jet in Alaska Airlines' (AS) fleet long carried a pointed statement of Pacific Northwest loyalty: \"Proudly All Boeing .\" In January 2026, the airline made a small but profound edit to that line, dropping the word \"All\" to make it \"Proudly Boeing\". Alaska has, of…",
+      "url": "https://simpleflying.com/why-alaska-airlines-dropped-proudly-all-boeing-even-though-airbus-jets-dont-wear-livery/",
       "source": "Simple Flying",
-      "author": "Antonio Di Trapani",
-      "published_at": "2026-11-30T06:00:17Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795909031894.png"
+      "author": "Jacob Johnson",
+      "published_at": "2026-12-01T17:01:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795809860850.png"
     },
     {
-      "title": "FAA Proposes AD Affecting 734 U.S.-Registered Bombardier Jets",
-      "description": "The FAA on Friday proposed a new airworthiness directive (AD) to address an unsafe condition affecting 734 U.S.-registered Bombardier business jets. The notice of proposed rulemaking (NPRM) follows an AD from Transport Canada that took effect in April. The latter was prompted by a report of…",
-      "url": "https://www.flyingmag.com/faa-proposed-ad-734-us-bombardier-business-jets/",
+      "title": "The FLYING Gift List 2026: Editors’ Top Picks for Pilots",
+      "description": ".fgl{max-width:760px;margin:0 auto;color:#1c1c1c;font-size:17px;line-height:1.65}.fgl h2{font-size:27px;color:#0A1628;margin:46px 0 16px;padding-top:14px;border-top:3px solid #E8002D}.fgl h3{font-size:23px;line-height:1.25;color:#0A1628;margin:4px 0 4px}.fgl p{margin:0 0…",
+      "url": "https://www.flyingmag.com/flying-gift-list-2026-editors-top-picks/",
       "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-11-28T14:00:00Z",
-      "image": null
+      "author": "FLYING Staff",
+      "published_at": "2026-12-01T17:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/01_TopPick_Avionics_Sentry-ADS-B_photo.jpg?w=1024"
     },
     {
-      "title": "Leonardo Drops Hint of New Agusta-Branded Helicopter",
-      "description": "Leonardo Helicopters on Friday teased what appears to be a new helicopter being developed by its Agusta brand. The manufacturer shared a short video on its social media accounts that depicts the rotorcraft cloaked in shadows. The video appears to show a helicopter with a four-bladed main rotor and…",
-      "url": "https://www.flyingmag.com/leonardo-drops-hint-of-new-agusta-branded-helicopter/",
+      "title": "Air Canada's 70-Seat Airbus A320s Are All-Business: All 4 Routes You Can Book",
+      "description": "Air Canada has one of the most unusual narrowbody sub-fleets in the world. Away from its regular Airbus A320 fleet, the airline operates Air Canada Jetz , a small all-premium group of aircraft designed primarily for private charters, sports teams, corporate groups, and entertainment clients.…",
+      "url": "https://simpleflying.com/air-canada-70-seat-a320s-all-business-4-routes-you-can-book/",
+      "source": "Simple Flying",
+      "author": "Paul Hartley",
+      "published_at": "2026-12-01T16:32:36Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/air_canada_jetz_1920x1080.jpg"
+    },
+    {
+      "title": "This 2006 Columbia 400 SLX Is a Beautiful, Blazing-Fast ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 2006 Columbia 400 SLX. We can trace…",
+      "url": "https://www.flyingmag.com/this-2006-columbia-400-slx-is-a-beautiful-blazing-fast-aircraftforsale-top-pick/",
       "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-11-27T20:00:00Z",
-      "image": null
+      "author": "Jonathan Welsh",
+      "published_at": "2026-12-01T16:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261130_161736.jpg?w=1024"
     },
     {
-      "title": "Woman Killed By Spinning Propeller at Alaska Airport",
-      "description": "An Alaska woman was killed when she walked into the spinning propeller of an aircraft. It happened at Big Lake Airport (PAGQ), approximately 20 miles north of Anchorage. According to a news release from the Alaska Department of Public Safety, the woman has been identified as 38-year-old Christina…",
-      "url": "https://www.flyingmag.com/woman-killed-by-spinning-propeller-at-alaska-airport/",
+      "title": "Got 1,000 Spare American Airlines Miles? Here’s How They Can Save Lives",
+      "description": "American Airlines is encouraging its loyalty members and frequent flyers to make a positive difference on Giving Tuesday by donating their AAdvantage miles to a wide range of partnered charitable causes. The usual minimum donation is just 1,000 miles, enabling even less frequent flyers to get in on…",
+      "url": "https://simpleflying.com/american-airlines-miles-donation/",
+      "source": "Simple Flying",
+      "author": "Jake Hardiman",
+      "published_at": "2026-12-01T15:02:28Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/075-american-airlines-airbus-a319-robin-guess-_-shutterstock.jpg"
+    },
+    {
+      "title": "Ghost in the Machine? When Your Airplane Calls for Help",
+      "description": "There are few things that strike fear into the heart of a CFI—because we are trained not to show it. The left side of our faces don’t sweat. Some of us can make grizzly bears back down with the mere glare of our eyes. But the one thing that will get a CFI’s attention is getting a call from the Air…",
+      "url": "https://www.flyingmag.com/ghost-in-the-machine-when-your-airplane-calls-for-help/",
       "source": "Flying Magazine",
       "author": "Meg Godlewski",
-      "published_at": "2026-11-27T16:54:30Z",
+      "published_at": "2026-12-01T15:00:00Z",
       "image": null
     },
     {
-      "title": "This 1981 Cessna 185 Skywagon Is a Thoughtfully Modified ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1981 Cessna 185 Skywagon. Cessna’s…",
-      "url": "https://www.flyingmag.com/this-1981-cessna-185-skywagon-is-a-thoughtfully-modified-aircraftforsale-top-pick/",
+      "title": "FAA Continues Probe Into Lycoming Engine Power Loss Issues",
+      "description": "The FAA is still investigating an uncommanded engine power loss affecting a significant portion of the U.S. flight training fleet, one year after issuing an initial safety warning regarding Lycoming engines. In December 2025 the agency released an Airworthiness Concern Sheet (ACS) regarding…",
+      "url": "https://www.flyingmag.com/faa-continues-probe-into-lycoming-engine-power-loss-issues/",
       "source": "Flying Magazine",
-      "author": "Jonathan Welsh",
-      "published_at": "2026-11-27T16:50:49Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/20261125_151626.jpg?w=1024"
+      "author": "Meg Godlewski",
+      "published_at": "2026-11-30T20:33:14Z",
+      "image": null
     },
     {
-      "title": "FedEx Jet Overruns Miami Runway, No Injuries Reported",
-      "description": "A Boeing MD-11 freighter operating as FedEx Flight 910 overran the runway at Miami International Airport (KMIA) on Wednesday evening, marking the second runway excursion at the airport since September. The FAA and Miami-Dade Sheriff’s Office said there were no reports of injuries to the flight crew…",
-      "url": "https://www.flyingmag.com/fedex-cargo-jet-miami-airport-runway-excursion/",
+      "title": "Archer Aviation’s eVTOL Air Taxi Flies in LA Area",
+      "description": "Archer Aviation said Monday that it began flying an all-electric air taxi in Los Angeles, where it plans to offer on-demand passenger services during the 2028 Summer Olympic Games. Archer said the first LA flight of the company’s prototype of Midnight, its planned electric vertical takeoff and…",
+      "url": "https://www.flyingmag.com/archer-aviation-evtol-air-taxi-los-angeles/",
       "source": "Flying Magazine",
       "author": "Jack Daleo",
-      "published_at": "2026-11-27T16:44:14Z",
+      "published_at": "2026-11-30T19:00:00Z",
       "image": null
     },
     {
-      "title": "‘Aviation Start’ Episode 8 Maps the Path From Enlisted Mechanic to Vice President of Maintenance",
-      "description": "The eighth episode of Aviation Start , FLYING’s career-focused video podcast hosted by Jamail Larkins, was recorded live at the 2026 NBAA Business Aviation Convention and Exhibition in Las Vegas, and it takes on the job Larkins calls the most in-demand in the aviation ecosystem: aircraft…",
-      "url": "https://www.flyingmag.com/aviation-start-episode-8-maps-the-path-from-enlisted-mechanic-to-vice-president-of-maintenance/",
+      "title": "Brazil Certifies Embraer’s Auto Takeoff System for E195-E2",
+      "description": "Embraer on Monday said its E195-E2 , the largest member of its second-generation E-Jet family, will be the first commercial aircraft to incorporate software-driven automatic takeoff technology. The manufacturer said Brazil’s Agência Nacional de Aviação Civil (ANAC) certified the Embraer Auto…",
+      "url": "https://www.flyingmag.com/brazil-certifies-embraer-auto-takeoff-e195-e2/",
       "source": "Flying Magazine",
-      "author": "FLYING Staff",
-      "published_at": "2026-11-27T16:25:09Z",
-      "image": "https://www.youtube.com/embed/Y8e1-AtYrGU"
-    },
-    {
-      "title": "The Ultimate Pilot Holiday Gift Guide 2026",
-      "description": "From hours logged in the cockpit to adventures beyond the airport, FLYING’s holiday gift guide has something for every kind of pilot and every stage of the aviation journey. This year’s picks span travel gear, training tools, hangar equipment, lifestyle gifts, and finds for the next generation of…",
-      "url": "https://www.flyingmag.com/the-ultimate-pilot-holiday-gift-guide-2027/",
-      "source": "Flying Magazine",
-      "author": "FLYING Staff",
-      "published_at": "2026-11-27T13:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
-    },
-    {
-      "title": "This 2016 Cirrus SR22T-G5 GTS Is a Well-Equipped, Low-Time ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 2016 Cirrus SR22T-G5 GTS. The Cirrus…",
-      "url": "https://www.flyingmag.com/this-2016-cirrus-sr22t-g5-gts-is-a-well-equipped-low-time-aircraftforsale-top-pick/",
-      "source": "Flying Magazine",
-      "author": "Jonathan Welsh",
-      "published_at": "2026-11-26T14:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/20261125_130719.jpg?w=1024"
-    },
-    {
-      "title": "FAA lifts Centennial Airport operations restrictions",
-      "description": "The FAA has approved a plan to mitigate safety concerns that prompted the agency to prohibit parallel runway departures, most pattern work, and touch-and-goes at Centennial Airport near Denver for nearly two months.",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/november/23/faa-lifts-centennial-airport-operations-restrictions?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-      "source": "AOPA",
-      "author": null,
-      "published_at": "2026-11-24T01:45:31Z",
-      "image": null
-    },
-    {
-      "title": "Vigilance protects airports",
-      "description": "As long as there have been airports, there has been pressure to build homes nearby. As recent cases in Colorado and Idaho demonstrate, early intervention is key to halting, redirecting, or at least mitigating incompatible real estate development.",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/november/23/vigilance-protects-airports?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-      "source": "AOPA",
-      "author": null,
-      "published_at": "2026-11-24T01:36:52Z",
+      "author": "Jack Daleo",
+      "published_at": "2026-11-30T16:30:00Z",
       "image": null
     }
   ]
