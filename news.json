@@ -1,61 +1,115 @@
 {
-  "generated_at": "2026-12-01T19:27:41.182163+00:00",
+  "generated_at": "2026-12-02T18:02:21.349564+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 14,
+  "count": 15,
   "articles": [
     {
-      "title": "Not Again: Santiago-Bound Qantas Boeing 787 Flies 6.5 Hours To Nowhere For 2nd Time In 4 Days",
-      "description": "A Qantas Boeing 787-9 Dreamliner operating flight QF27 from Sydney Kingsford Smith Airport (SYD) to Santiago Arturo Merino Benítez Airport (SCL), Chile, returned to Australia on December 1 after a mechanical issue forced the aircraft to abandon its transpacific journey. The aircraft, registered as…",
-      "url": "https://simpleflying.com/qantas-boeing-787-santiago-flight-to-nowhere-2nd-time-4-days/",
+      "title": "EATs: Why Airports Would Rather Have Planes Taxi Around Runways Rather Than Getting Clearance Through It",
+      "description": "An aircraft taking a longer route around a runway sounds like an inefficiency airports would normally try to eliminate. Yet at some of the world's busiest airports, that extra taxiing can help keep aircraft moving, reduce runway crossings and make ground operations more predictable. The…",
+      "url": "https://simpleflying.com/airports-rather-planes-taxi-round-runways-getting-clearance-through/",
       "source": "Simple Flying",
-      "author": "Victoria Agronsky",
-      "published_at": "2026-12-01T19:07:52Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2640424999_cropped.jpg"
+      "author": "Antonio Di Trapani",
+      "published_at": "2026-12-02T18:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795907784429.png"
     },
     {
-      "title": "Delta Air Lines Unveils Shortest Transatlantic Flights In 6 Years: See Map Now",
-      "description": "In 2027, more than 50 scheduled passenger airlines will operate transatlantic flights from the USA. With an average of 87 daily departures, Delta Air Lines will be the second-largest operator in this sense, after United Airlines.",
-      "url": "https://simpleflying.com/delta-air-lines-unveils-shortest-transatlantic-flights-for-6-years/",
-      "source": "Simple Flying",
-      "author": "James Pearson",
-      "published_at": "2026-12-01T19:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/delta-air-lines-boeing-757-1.png"
-    },
-    {
-      "title": "5 Airlines With The World's Best Business Class Seats For Transpacific Flights",
-      "description": "Transpacific flights are among the longest commercial journeys in the world, often stretching well beyond twelve hours and pushing both passengers and aircraft to their limits. In this environment, business class is no longer just about reclining seats and upgraded meals, but rather about creating…",
-      "url": "https://simpleflying.com/5-airlines-with-worlds-best-business-class-seats-for-transpacific-flights/",
-      "source": "Simple Flying",
-      "author": "Steven Walker",
-      "published_at": "2026-12-01T18:31:20Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/5-airlines-with-the-world-s-best-business-class-seats-for-transpacific-flights.jpg"
-    },
-    {
-      "title": "Breaking: Boeing Lands First US 777X Order",
-      "description": "Last Updated: 1:52 PM EST Dec 1, 2026 by Aaron Bailey.",
-      "url": "https://simpleflying.com/boeing-lands-first-us-777x-order/",
-      "source": "Simple Flying",
-      "author": "Tom Boon",
-      "published_at": "2026-12-01T17:45:36Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/breaking-news.jpg"
-    },
-    {
-      "title": "Air Transat Cancels All Flights To 3 European Destinations: See Full List Now",
-      "description": "Air Transat is the fourth-largest international operator in Canada. In 2026, Cirium Diio data shows that the leisure airline has an average of 33 daily departures beyond the country's border, varying from as few as 14 to as many as 50. Only Air Canada, WestJet, and Porter have more.",
-      "url": "https://simpleflying.com/air-transat-cancels-all-flights-to-3-european-destinations/",
-      "source": "Simple Flying",
-      "author": "James Pearson",
-      "published_at": "2026-12-01T17:01:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/797-air-transat-airbus-a330-ross-howey-photo-_-shutterstock.jpg"
-    },
-    {
-      "title": "Why Alaska Airlines Dropped \"Proudly All Boeing\" Even Though Airbus Jets Don't Wear Its Livery",
-      "description": "The nose of nearly every mainline jet in Alaska Airlines' (AS) fleet long carried a pointed statement of Pacific Northwest loyalty: \"Proudly All Boeing .\" In January 2026, the airline made a small but profound edit to that line, dropping the word \"All\" to make it \"Proudly Boeing\". Alaska has, of…",
-      "url": "https://simpleflying.com/why-alaska-airlines-dropped-proudly-all-boeing-even-though-airbus-jets-dont-wear-livery/",
+      "title": "The Airlines Where Premium Economy Is The Smarter Buy Than Business Class In 2026",
+      "description": "Premium economy or business class has become a much more common question for travelers, especially since lie-flat suites routinely cost three to four times the fare of a mid-tier ticket. On a select group of global carriers, the actual difference in comfort, personal space, and onboard service has…",
+      "url": "https://simpleflying.com/the-airlines-where-premium-economy-is-the-smarter-buy-than-business-class-in-2026/",
       "source": "Simple Flying",
       "author": "Jacob Johnson",
-      "published_at": "2026-12-01T17:01:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795809860850.png"
+      "published_at": "2026-12-02T17:51:16Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/premium-economy.png"
+    },
+    {
+      "title": "Air Canada Cancels All Flights To \"Utterly Terrible\" Destination: See Map Now",
+      "description": "Air Canada has become the latest international airline to announce its withdrawal from Tulum International Airport (TQO) in Mexico. The Canadian flag carrier will suspend its remaining two routes to the airport in January 2027, less than three years after becoming the first Canadian airline to…",
+      "url": "https://simpleflying.com/air-canada-cancels-all-flights-to-this-destination/",
+      "source": "Simple Flying",
+      "author": "Paul Hartley",
+      "published_at": "2026-12-02T16:50:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air_canada_blue_skies_1920x1080.jpg"
+    },
+    {
+      "title": "Air Force One's Stopgap Boeing 747-8 Flew 7,500 Nautical Miles Nonstop, Farther Than Its $5.3 Billion Replacements May Manage",
+      "description": "The US presidential aircraft fleet has reached an interesting turning point after an interim Boeing 747-8 completed an extraordinary nonstop journey from Shenzhen Bao'an International Airport (SZX) to Joint Base Andrews, Maryland. The aircraft, known as the VC-25B Bridge, covered approximately…",
+      "url": "https://simpleflying.com/air-force-one-stopgap-boeing-747-8-flew-7500-nautical-miles-father-5-billion-replacements-manage/",
+      "source": "Simple Flying",
+      "author": "Steven Walker",
+      "published_at": "2026-12-02T15:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-force-one.png"
+    },
+    {
+      "title": "This 1993 Beechcraft Bonanza F33A Is a Smooth, Satisfying ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1993 Beechcraft Bonanza F33A . It is…",
+      "url": "https://www.flyingmag.com/this-1993-beechcraft-bonanza-f33a-is-a-smooth-satisfying-aircraftforsale-top-pick/",
+      "source": "Flying Magazine",
+      "author": "Jonathan Welsh",
+      "published_at": "2026-12-02T15:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261201_121610.jpg?w=1024"
+    },
+    {
+      "title": "The Staggering Number Of 777s Boeing Has Delivered Over 3 Decades",
+      "description": "Boeing ’s best-selling widebody has been waiting for its replacement since 2013, yet the replacement has still not carried a single paying passenger. That makes the 777 one of the stranger success stories in commercial aviation : more than three decades after United Airlines received the first…",
+      "url": "https://simpleflying.com/staggering-number-777s-boeing-delivered-3-decades/",
+      "source": "Simple Flying",
+      "author": "Antonio Di Trapani",
+      "published_at": "2026-12-02T14:00:52Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795808810141.png"
+    },
+    {
+      "title": "Can a Flight School Fire a Student Pilot?",
+      "description": "Question: Can a flight school “fire” a student? A former CFI said I was let go for failure to make adequate progress. I was training at a Part 61 school for the better part of two years, and today I got an email telling me I was no longer going to be allowed to schedule, and they returned the $400…",
+      "url": "https://www.flyingmag.com/can-a-flight-school-fire-a-student-pilot/",
+      "source": "Flying Magazine",
+      "author": "Meg Godlewski",
+      "published_at": "2026-12-02T14:00:00Z",
+      "image": null
+    },
+    {
+      "title": "Lufthansa's Strange 96-Mile Route With 1 Flight A Month: See Map Now",
+      "description": "It is not very common for airlines to operate scheduled flights just once a month on a particular route. However, some do, often to accommodate specific events or occasions. Lufthansa operates one such service between Frankfurt Airport (FRA) and Strasbourg Airport (SXB) in France.",
+      "url": "https://simpleflying.com/lufthansas-strange-96-mile-route-with-1-flight-a-month-see-map-now/",
+      "source": "Simple Flying",
+      "author": "Prachi Patel",
+      "published_at": "2026-12-02T13:59:02Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2271774851_cropped.jpg"
+    },
+    {
+      "title": "Why Did Emirates Order The Boeing 777X And Not More Airbus A350s?",
+      "description": "For Emirates, one of the largest long-haul airlines in the world, it has 30 A350 airframes in service and 43 remaining on order for a total of 73. However, it also has orders for over 200 Boeing 777X aircraft. This plane, however, has less range. So why, exactly, is Emirates committing so heavily…",
+      "url": "https://simpleflying.com/video/why-did-emirates-order-the-boeing-777x-and-not-more-airbus-a350s/",
+      "source": "Simple Flying",
+      "author": "Chris Loh",
+      "published_at": "2026-12-02T13:32:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/emirates-more-777x.jpg"
+    },
+    {
+      "title": "Flying the Dinosaur That Is the Boeing 727",
+      "description": "The cockpit was filled to its capacity. I sat in one of the jumpseats with a newly type-rated Boeing 727 captain in the other. The second newly type-rated captain occupied the left seat and was about to complete his third and final landing. His entire body was rigid, his left fingers gripping the…",
+      "url": "https://www.flyingmag.com/flying-the-dinosaur-that-is-the-boeing-727/",
+      "source": "Flying Magazine",
+      "author": "Les Abend",
+      "published_at": "2026-12-02T13:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
+    },
+    {
+      "title": "Singapore Airlines Launches 5 New Routes: See Full List Now",
+      "description": "Influenced by having no domestic market and a fleet of 153 passenger aircraft, Singapore Airlines is the world's 19th-largest international operator. In December 2026, the Star Alliance member has 180 daily departures from Changi , up 4% on the festive month last year.",
+      "url": "https://simpleflying.com/singapore-airlines-launches-5-new-routes/",
+      "source": "Simple Flying",
+      "author": "James Pearson",
+      "published_at": "2026-12-02T12:00:20Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/singapore-airlines-a350-900-landing-in-indonesia.jpg"
+    },
+    {
+      "title": "Florida A&P Mechanic Facing Fraud Charges Evicted From Airport",
+      "description": "Justin Smith, a Florida-based A&P mechanic facing multiple counts of fraud stemming from false promises of aircraft repair and inspections performed, will no longer be operating a business out of Sebring Regional Airport (KSEF). Smith, 32, the owner of Hendricks Field Aviation, holds an A&P/IA…",
+      "url": "https://www.flyingmag.com/florida-ap-mechanic-facing-fraud-charges-evicted-from-airport/",
+      "source": "Flying Magazine",
+      "author": "Meg Godlewski",
+      "published_at": "2026-12-01T21:00:00Z",
+      "image": null
     },
     {
       "title": "The FLYING Gift List 2026: Editors’ Top Picks for Pilots",
@@ -67,15 +121,6 @@
       "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/01_TopPick_Avionics_Sentry-ADS-B_photo.jpg?w=1024"
     },
     {
-      "title": "Air Canada's 70-Seat Airbus A320s Are All-Business: All 4 Routes You Can Book",
-      "description": "Air Canada has one of the most unusual narrowbody sub-fleets in the world. Away from its regular Airbus A320 fleet, the airline operates Air Canada Jetz , a small all-premium group of aircraft designed primarily for private charters, sports teams, corporate groups, and entertainment clients.…",
-      "url": "https://simpleflying.com/air-canada-70-seat-a320s-all-business-4-routes-you-can-book/",
-      "source": "Simple Flying",
-      "author": "Paul Hartley",
-      "published_at": "2026-12-01T16:32:36Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/air_canada_jetz_1920x1080.jpg"
-    },
-    {
       "title": "This 2006 Columbia 400 SLX Is a Beautiful, Blazing-Fast ‘AircraftForSale’ Top Pick",
       "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 2006 Columbia 400 SLX. We can trace…",
       "url": "https://www.flyingmag.com/this-2006-columbia-400-slx-is-a-beautiful-blazing-fast-aircraftforsale-top-pick/",
@@ -85,48 +130,12 @@
       "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261130_161736.jpg?w=1024"
     },
     {
-      "title": "Got 1,000 Spare American Airlines Miles? Here’s How They Can Save Lives",
-      "description": "American Airlines is encouraging its loyalty members and frequent flyers to make a positive difference on Giving Tuesday by donating their AAdvantage miles to a wide range of partnered charitable causes. The usual minimum donation is just 1,000 miles, enabling even less frequent flyers to get in on…",
-      "url": "https://simpleflying.com/american-airlines-miles-donation/",
-      "source": "Simple Flying",
-      "author": "Jake Hardiman",
-      "published_at": "2026-12-01T15:02:28Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/075-american-airlines-airbus-a319-robin-guess-_-shutterstock.jpg"
-    },
-    {
       "title": "Ghost in the Machine? When Your Airplane Calls for Help",
       "description": "There are few things that strike fear into the heart of a CFI—because we are trained not to show it. The left side of our faces don’t sweat. Some of us can make grizzly bears back down with the mere glare of our eyes. But the one thing that will get a CFI’s attention is getting a call from the Air…",
       "url": "https://www.flyingmag.com/ghost-in-the-machine-when-your-airplane-calls-for-help/",
       "source": "Flying Magazine",
       "author": "Meg Godlewski",
       "published_at": "2026-12-01T15:00:00Z",
-      "image": null
-    },
-    {
-      "title": "FAA Continues Probe Into Lycoming Engine Power Loss Issues",
-      "description": "The FAA is still investigating an uncommanded engine power loss affecting a significant portion of the U.S. flight training fleet, one year after issuing an initial safety warning regarding Lycoming engines. In December 2025 the agency released an Airworthiness Concern Sheet (ACS) regarding…",
-      "url": "https://www.flyingmag.com/faa-continues-probe-into-lycoming-engine-power-loss-issues/",
-      "source": "Flying Magazine",
-      "author": "Meg Godlewski",
-      "published_at": "2026-11-30T20:33:14Z",
-      "image": null
-    },
-    {
-      "title": "Archer Aviation’s eVTOL Air Taxi Flies in LA Area",
-      "description": "Archer Aviation said Monday that it began flying an all-electric air taxi in Los Angeles, where it plans to offer on-demand passenger services during the 2028 Summer Olympic Games. Archer said the first LA flight of the company’s prototype of Midnight, its planned electric vertical takeoff and…",
-      "url": "https://www.flyingmag.com/archer-aviation-evtol-air-taxi-los-angeles/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-11-30T19:00:00Z",
-      "image": null
-    },
-    {
-      "title": "Brazil Certifies Embraer’s Auto Takeoff System for E195-E2",
-      "description": "Embraer on Monday said its E195-E2 , the largest member of its second-generation E-Jet family, will be the first commercial aircraft to incorporate software-driven automatic takeoff technology. The manufacturer said Brazil’s Agência Nacional de Aviação Civil (ANAC) certified the Embraer Auto…",
-      "url": "https://www.flyingmag.com/brazil-certifies-embraer-auto-takeoff-e195-e2/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-11-30T16:30:00Z",
       "image": null
     }
   ]
