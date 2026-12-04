@@ -1,141 +1,141 @@
 {
-  "generated_at": "2026-12-02T18:02:21.349564+00:00",
+  "generated_at": "2026-12-04T19:15:41.185202+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
   "count": 15,
   "articles": [
     {
-      "title": "EATs: Why Airports Would Rather Have Planes Taxi Around Runways Rather Than Getting Clearance Through It",
-      "description": "An aircraft taking a longer route around a runway sounds like an inefficiency airports would normally try to eliminate. Yet at some of the world's busiest airports, that extra taxiing can help keep aircraft moving, reduce runway crossings and make ground operations more predictable. The…",
-      "url": "https://simpleflying.com/airports-rather-planes-taxi-round-runways-getting-clearance-through/",
-      "source": "Simple Flying",
-      "author": "Antonio Di Trapani",
-      "published_at": "2026-12-02T18:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795907784429.png"
+      "title": "Piper Cherokee Crash Near Grand Canyon Kills 3",
+      "description": "A Piper PA-28-180 Cherokee crashed Thursday near the Grand Canyon in Arizona, killing the pilot and both passengers, according to the FAA. The agency said the piston single collided with terrain for unknown reasons near Valle, Arizona, about 50 miles northwest of Flagstaff, around 6:25 p.m. MST.…",
+      "url": "https://www.flyingmag.com/piper-cherokee-plane-crash-grand-canyon-kills-3/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-04T19:13:22Z",
+      "image": null
     },
     {
-      "title": "The Airlines Where Premium Economy Is The Smarter Buy Than Business Class In 2026",
-      "description": "Premium economy or business class has become a much more common question for travelers, especially since lie-flat suites routinely cost three to four times the fare of a mid-tier ticket. On a select group of global carriers, the actual difference in comfort, personal space, and onboard service has…",
-      "url": "https://simpleflying.com/the-airlines-where-premium-economy-is-the-smarter-buy-than-business-class-in-2026/",
+      "title": "Breeze Airways Launches 11 New Routes From 3 Busiest Airports: See Full List Now",
+      "description": "Breeze Airways continues to expand its network across the United States , as the low-cost carrier offers nonstop services between secondary airports. The airline 's three busiest airports , Tampa International Airport (TPA), Raleigh-Durham (RDU) and Orlando International Airport (MCO), are all set…",
+      "url": "https://simpleflying.com/breeze-airways-launches-11-new-routes-from-3-busiest-airports/",
+      "source": "Simple Flying",
+      "author": "Aaron Bailey",
+      "published_at": "2026-12-04T19:07:14Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/breeze-airways-raleigh-durham-landing-golden-hour.jpg"
+    },
+    {
+      "title": "The 1981 Decision That Forced Boeing To Rework The Cockpits Of 30 Early 767s",
+      "description": "When Boeing launched its widebody 767 jet in 1978, the flight deck was built for a three-person cockpit that would include the flight engineer in addition to the captain and first officer. The choice was largely a product of union pressures at the time, even though Boeing was already designing a…",
+      "url": "https://simpleflying.com/1981-decision-forced-boeing-rework-cockpit-30-early-767s/",
+      "source": "Simple Flying",
+      "author": "Luke Diaz",
+      "published_at": "2026-12-04T19:00:21Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing-767-factory.png"
+    },
+    {
+      "title": "American Airlines Airbus A319 Emergency Diverts After A/C Pumps 104-Degree Air Into Cabin",
+      "description": "An American Airlines flight was forced to divert to Indianapolis when the Airbus A319's air conditioning malfunctioned. This forced 104°F (40°C) hot air into the cabin , making the experience unpleasant for many passengers. This led the pilots to divert out of an abundance of caution, veering away…",
+      "url": "https://simpleflying.com/american-airlines-airbus-a319-emergency-diverts-ac-pumps-104-degree-air-cabin/",
+      "source": "Simple Flying",
+      "author": "Aaron Bailey",
+      "published_at": "2026-12-04T18:18:16Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-airbus-a319-100-at-golden-hour.jpg"
+    },
+    {
+      "title": "How Much Fuel Will Hawaiian Airlines Save By Swapping Out Its Old Boeing 717s With Alaska's 737s?",
+      "description": "How much fuel Hawaiian Airlines (HA) will save by replacing its aging Boeing 717s with Boeing 737-800s from Alaska Airlines (AS) is a straightforward question with no simple bottom-line number. Alaska Air Group has not published an official fuel-savings estimate for the swap, and in short-haul…",
+      "url": "https://simpleflying.com/how-much-fuel-hawaiian-airlines-save-swapping-out-old-boeing-717s-alaska-737s/",
       "source": "Simple Flying",
       "author": "Jacob Johnson",
-      "published_at": "2026-12-02T17:51:16Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/premium-economy.png"
+      "published_at": "2026-12-04T17:01:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/hawaiian-737.png"
     },
     {
-      "title": "Air Canada Cancels All Flights To \"Utterly Terrible\" Destination: See Map Now",
-      "description": "Air Canada has become the latest international airline to announce its withdrawal from Tulum International Airport (TQO) in Mexico. The Canadian flag carrier will suspend its remaining two routes to the airport in January 2027, less than three years after becoming the first Canadian airline to…",
-      "url": "https://simpleflying.com/air-canada-cancels-all-flights-to-this-destination/",
+      "title": "United Airlines Flies Hundreds Of Kids To The \"North Pole\" On 13 Fantasy Flights Worldwide",
+      "description": "United Airlines is bringing holiday cheer to deserving children and their families through fantasy flights to the \"North Pole.\" Over 1,600 United employees volunteer their time, transforming airport gates and hangars into winter wonderlands for the children. These areas are completed with holiday…",
+      "url": "https://simpleflying.com/united-airlines-fantasy-flights-north-pole-2026/",
+      "source": "Simple Flying",
+      "author": "Louis Hardiman",
+      "published_at": "2026-12-04T17:00:54Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/fantasy-flight-iah-20251213_arizpe_2232-enhanced-1796400489508.jpg"
+    },
+    {
+      "title": "Why Up To 10 Nearly-New Airbus A220s Will Be Scrapped In 2027",
+      "description": "Florida-based aviation aftermarket specialist GA Telesis announced earlier this week that it has acquired its first Airbus A220-300 for dismantling. The aircraft, previously owned by EgyptAir before joining Breeze Airways' fleet, is less than seven years old. More significantly, the company says…",
+      "url": "https://simpleflying.com/why-up-to-10-nearly-new-airbus-a220s-will-be-scrapped-in-2027/",
       "source": "Simple Flying",
       "author": "Paul Hartley",
-      "published_at": "2026-12-02T16:50:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air_canada_blue_skies_1920x1080.jpg"
+      "published_at": "2026-12-04T16:31:34Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/egyptair_a220_1920x1080-1.jpg"
     },
     {
-      "title": "Air Force One's Stopgap Boeing 747-8 Flew 7,500 Nautical Miles Nonstop, Farther Than Its $5.3 Billion Replacements May Manage",
-      "description": "The US presidential aircraft fleet has reached an interesting turning point after an interim Boeing 747-8 completed an extraordinary nonstop journey from Shenzhen Bao'an International Airport (SZX) to Joint Base Andrews, Maryland. The aircraft, known as the VC-25B Bridge, covered approximately…",
-      "url": "https://simpleflying.com/air-force-one-stopgap-boeing-747-8-flew-7500-nautical-miles-father-5-billion-replacements-manage/",
+      "title": "Snowplanes & Northern Lights: Alaska Airlines Unveils Its 10th Annual Holiday Sweater",
+      "description": "Alaska Airlines has once again announced a holiday sweater now for sale. The announcement marks the 10th year of the airline's festive jumpers, which it calls its \"coziest tradition.\" The design brings together the airline's heritage, ambitions, and Alaskan imagery.",
+      "url": "https://simpleflying.com/alaska-airlines-10th-holiday-sweater-2026/",
       "source": "Simple Flying",
-      "author": "Steven Walker",
-      "published_at": "2026-12-02T15:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-force-one.png"
+      "author": "Louis Hardiman",
+      "published_at": "2026-12-04T16:02:59Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/20261124_as_holiday_sweater_0278-e1796347294745-enhanced-1796397671976.jpg"
     },
     {
-      "title": "This 1993 Beechcraft Bonanza F33A Is a Smooth, Satisfying ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1993 Beechcraft Bonanza F33A . It is…",
-      "url": "https://www.flyingmag.com/this-1993-beechcraft-bonanza-f33a-is-a-smooth-satisfying-aircraftforsale-top-pick/",
+      "title": "This 1941 Boeing-Stearman PT-17 is a Golden Age ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1941 Boeing-Stearman PT-17. One…",
+      "url": "https://www.flyingmag.com/this-1941-boeing-stearman-pt-17-is-a-golden-age-aircraftforsale-top-pick-2/",
       "source": "Flying Magazine",
       "author": "Jonathan Welsh",
-      "published_at": "2026-12-02T15:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261201_121610.jpg?w=1024"
+      "published_at": "2026-12-04T15:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261202_223212.jpg?w=1024"
     },
     {
-      "title": "The Staggering Number Of 777s Boeing Has Delivered Over 3 Decades",
-      "description": "Boeing ’s best-selling widebody has been waiting for its replacement since 2013, yet the replacement has still not carried a single paying passenger. That makes the 777 one of the stranger success stories in commercial aviation : more than three decades after United Airlines received the first…",
-      "url": "https://simpleflying.com/staggering-number-777s-boeing-delivered-3-decades/",
-      "source": "Simple Flying",
-      "author": "Antonio Di Trapani",
-      "published_at": "2026-12-02T14:00:52Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795808810141.png"
-    },
-    {
-      "title": "Can a Flight School Fire a Student Pilot?",
-      "description": "Question: Can a flight school “fire” a student? A former CFI said I was let go for failure to make adequate progress. I was training at a Part 61 school for the better part of two years, and today I got an email telling me I was no longer going to be allowed to schedule, and they returned the $400…",
-      "url": "https://www.flyingmag.com/can-a-flight-school-fire-a-student-pilot/",
+      "title": "2 Dead After Beech Baron Crashes Into Texas Home",
+      "description": "A multiengine flight instructor and student aboard a Beechcraft 55 Baron died after the airplane crashed into the garage of a home in Texas on Wednesday. Per an FAA preliminary accident notice, the twin-engine piston aircraft crashed for unknown reasons during an instructional flight. The agency…",
+      "url": "https://www.flyingmag.com/2-dead-beechcraft-baron-crashes-into-texas-home/",
       "source": "Flying Magazine",
-      "author": "Meg Godlewski",
-      "published_at": "2026-12-02T14:00:00Z",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-04T14:00:00Z",
       "image": null
     },
     {
-      "title": "Lufthansa's Strange 96-Mile Route With 1 Flight A Month: See Map Now",
-      "description": "It is not very common for airlines to operate scheduled flights just once a month on a particular route. However, some do, often to accommodate specific events or occasions. Lufthansa operates one such service between Frankfurt Airport (FRA) and Strasbourg Airport (SXB) in France.",
-      "url": "https://simpleflying.com/lufthansas-strange-96-mile-route-with-1-flight-a-month-see-map-now/",
-      "source": "Simple Flying",
-      "author": "Prachi Patel",
-      "published_at": "2026-12-02T13:59:02Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2271774851_cropped.jpg"
-    },
-    {
-      "title": "Why Did Emirates Order The Boeing 777X And Not More Airbus A350s?",
-      "description": "For Emirates, one of the largest long-haul airlines in the world, it has 30 A350 airframes in service and 43 remaining on order for a total of 73. However, it also has orders for over 200 Boeing 777X aircraft. This plane, however, has less range. So why, exactly, is Emirates committing so heavily…",
-      "url": "https://simpleflying.com/video/why-did-emirates-order-the-boeing-777x-and-not-more-airbus-a350s/",
-      "source": "Simple Flying",
-      "author": "Chris Loh",
-      "published_at": "2026-12-02T13:32:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/emirates-more-777x.jpg"
-    },
-    {
-      "title": "Flying the Dinosaur That Is the Boeing 727",
-      "description": "The cockpit was filled to its capacity. I sat in one of the jumpseats with a newly type-rated Boeing 727 captain in the other. The second newly type-rated captain occupied the left seat and was about to complete his third and final landing. His entire body was rigid, his left fingers gripping the…",
-      "url": "https://www.flyingmag.com/flying-the-dinosaur-that-is-the-boeing-727/",
-      "source": "Flying Magazine",
-      "author": "Les Abend",
-      "published_at": "2026-12-02T13:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
-    },
-    {
-      "title": "Singapore Airlines Launches 5 New Routes: See Full List Now",
-      "description": "Influenced by having no domestic market and a fleet of 153 passenger aircraft, Singapore Airlines is the world's 19th-largest international operator. In December 2026, the Star Alliance member has 180 daily departures from Changi , up 4% on the festive month last year.",
-      "url": "https://simpleflying.com/singapore-airlines-launches-5-new-routes/",
-      "source": "Simple Flying",
-      "author": "James Pearson",
-      "published_at": "2026-12-02T12:00:20Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/singapore-airlines-a350-900-landing-in-indonesia.jpg"
-    },
-    {
-      "title": "Florida A&P Mechanic Facing Fraud Charges Evicted From Airport",
-      "description": "Justin Smith, a Florida-based A&P mechanic facing multiple counts of fraud stemming from false promises of aircraft repair and inspections performed, will no longer be operating a business out of Sebring Regional Airport (KSEF). Smith, 32, the owner of Hendricks Field Aviation, holds an A&P/IA…",
-      "url": "https://www.flyingmag.com/florida-ap-mechanic-facing-fraud-charges-evicted-from-airport/",
-      "source": "Flying Magazine",
-      "author": "Meg Godlewski",
-      "published_at": "2026-12-01T21:00:00Z",
-      "image": null
-    },
-    {
-      "title": "The FLYING Gift List 2026: Editors’ Top Picks for Pilots",
-      "description": ".fgl{max-width:760px;margin:0 auto;color:#1c1c1c;font-size:17px;line-height:1.65}.fgl h2{font-size:27px;color:#0A1628;margin:46px 0 16px;padding-top:14px;border-top:3px solid #E8002D}.fgl h3{font-size:23px;line-height:1.25;color:#0A1628;margin:4px 0 4px}.fgl p{margin:0 0…",
-      "url": "https://www.flyingmag.com/flying-gift-list-2026-editors-top-picks/",
+      "title": "Last-Minute Holiday Gift Guide for Pilots and Aviation Enthusiasts",
+      "description": "Whether your pilot is just starting ground school or already planning their next avionics upgrade, FLYING’s 2026 holiday gift guide has something to make their season brighter. We’ve rounded up gear, gadgets, and gifts for every stage of the flying journey: training courses for the student working…",
+      "url": "https://www.flyingmag.com/last-minute-holiday-gift-guide-for-pilots-and-aviation-enthusiasts/",
       "source": "Flying Magazine",
       "author": "FLYING Staff",
-      "published_at": "2026-12-01T17:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/01_TopPick_Avionics_Sentry-ADS-B_photo.jpg?w=1024"
+      "published_at": "2026-12-04T13:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/AviatorPro-FLYING-dark.png?w=1024"
     },
     {
-      "title": "This 2006 Columbia 400 SLX Is a Beautiful, Blazing-Fast ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 2006 Columbia 400 SLX. We can trace…",
-      "url": "https://www.flyingmag.com/this-2006-columbia-400-slx-is-a-beautiful-blazing-fast-aircraftforsale-top-pick/",
+      "title": "AOPA asks for delay on Falcon Field landing fees vote",
+      "description": "AOPA is asking the Mesa City Council to delay a vote scheduled for December 8 to implement a revised landing fee structure at Falcon Field in Arizona.",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/03/aopa-asks-for-delay-on-falcon-field-landing-fees-vote?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "source": "AOPA",
+      "author": null,
+      "published_at": "2026-12-04T02:30:33Z",
+      "image": null
+    },
+    {
+      "title": "NTSB: Helicopters Were Flying Close Before Oregon Midair Collision",
+      "description": "The National Transportation Safety Board is sifting through the eyewitness accounts of the midair collision between two helicopters near McMinnville Municipal Airport (KMMV) in Oregon in October. Witnesses said the aircraft were at approximately the same altitude before impact and flying in “close…",
+      "url": "https://www.flyingmag.com/ntsb-helicopters-flying-close-oregon-midair/",
       "source": "Flying Magazine",
-      "author": "Jonathan Welsh",
-      "published_at": "2026-12-01T16:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261130_161736.jpg?w=1024"
+      "author": "Jack Daleo",
+      "published_at": "2026-12-03T21:30:00Z",
+      "image": null
     },
     {
-      "title": "Ghost in the Machine? When Your Airplane Calls for Help",
-      "description": "There are few things that strike fear into the heart of a CFI—because we are trained not to show it. The left side of our faces don’t sweat. Some of us can make grizzly bears back down with the mere glare of our eyes. But the one thing that will get a CFI’s attention is getting a call from the Air…",
-      "url": "https://www.flyingmag.com/ghost-in-the-machine-when-your-airplane-calls-for-help/",
+      "title": "Boeing Takes Largest Share of Electric and Autonomous Air Taxi Firm Archer",
+      "description": "Boeing is now the largest shareholder of Archer Aviation, the developer of electric vertical takeoff and landing (eVTOL) and autonomous aircraft as well as aviation-specific artificial intelligence technology. Boeing in August agreed to sell its Wisk Aero, SkyGrid, and Insitu businesses to Archer…",
+      "url": "https://www.flyingmag.com/boeing-share-electric-autonomous-air-taxi-archer/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-03T17:00:00Z",
+      "image": null
+    },
+    {
+      "title": "Family Files Lawsuit in Fatal TV News Helicopter Crash",
+      "description": "The family of a Los Angeles television reporter killed in a news helicopter crash has filed a wrongful-death lawsuit against the aircraft’s owner, maintenance provider, and engine manufacturer, alleging a history of mechanical issues and a failure to provide a safe aircraft. The accident happened…",
+      "url": "https://www.flyingmag.com/family-files-lawsuit-in-fatal-tv-news-helicopter-crash/",
       "source": "Flying Magazine",
       "author": "Meg Godlewski",
-      "published_at": "2026-12-01T15:00:00Z",
+      "published_at": "2026-12-03T15:00:00Z",
       "image": null
     }
   ]
