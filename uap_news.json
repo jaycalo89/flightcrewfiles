@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-04T19:15:45.098572+00:00",
+  "generated_at": "2026-12-07T20:21:59.154490+00:00",
   "query": "RSS: The Black Vault, UFOs: Scientific Research, Mystery Wire, Live Science",
   "count": 4,
   "articles": [
+    {
+      "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
+      "description": "Artificial intelligence is remarkable in many ways, but it can't reason or think like a human being. It relies entirely on what we give it — human inputs and training data. Once it gets a prompt, it uses that data to predict patterns and return the most likely response. Give it a small task, and it…",
+      "url": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
+      "source": "Live Science",
+      "author": "Toby Walsh",
+      "published_at": "2026-12-05T09:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/gNGvGvkWGrqVQCiZPBWGKW-1920-80.jpg"
+    },
     {
       "title": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
       "description": "Meteorologist Reed Timmer has been chasing tornadoes since 1998, when he was a freshman at the University of Oklahoma. Less than a decade later, he was propelled into the spotlight as one of the stars of the TV series \"Storm Chasers.\" Now, his career pursuing the world's most powerful tornadoes is…",
@@ -28,15 +37,6 @@
       "source": "UFOs: Scientific Research",
       "author": "Keith Basterfield",
       "published_at": "2025-12-08T08:20:00Z",
-      "image": null
-    },
-    {
-      "title": "Trove of James E. McDonald UAP related material",
-      "description": "A collection of UAP related, and other documents by/about the late James E. McDonald has been uploaded to a server at Princeton University in the USA. The collection sits on the website of Kirk T. McDonald, Professor Emeritus, Department of Physics at Princeton. Ann Druffel's 2003 book titled…",
-      "url": "https://ufos-scientificresearch.blogspot.com/2025/12/trove-of-james-e-mcdonald-uap-related.html",
-      "source": "UFOs: Scientific Research",
-      "author": "Keith Basterfield",
-      "published_at": "2025-12-06T09:14:00Z",
       "image": null
     }
   ]

@@ -1,8 +1,125 @@
 {
-  "generated_at": "2026-12-04T19:15:41.185202+00:00",
+  "generated_at": "2026-12-07T20:21:49.596466+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 15,
+  "count": 17,
   "articles": [
+    {
+      "title": "United Airlines Launches 3 New International Routes From Major Hub: See Full List Now",
+      "description": "United Airlines , the world's largest carrier by fleet size, has revealed three new routes that the carrier will serve from its Washington Dulles International Airport (IAD) hub . The airline's expansion from this East Coast airport will provide three new narrowbody routes to Canada and Costa Rica,…",
+      "url": "https://simpleflying.com/united-airlines-launches-3-new-international-routes-from-major-hub/",
+      "source": "Simple Flying",
+      "author": "Aaron Bailey",
+      "published_at": "2026-12-07T20:15:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/008-united-airlines-boeing-737-max-8-mkphoto12-_-shutterstock.jpg"
+    },
+    {
+      "title": "Bomb Threat On Turkish Airlines Flight Shuts Down Major Airport For 3+ Hours",
+      "description": "A bomb threat against a Turkish Airlines flight forced the temporary closure of Zagreb Airport (ZAG) on Monday, leaving passengers stranded and disrupting the operations of at least eight airlines. AP News reports that the Croatian capital's airport suspended commercial flights for more than three…",
+      "url": "https://simpleflying.com/bomb-threat-turkish-airlines-shuts-down-airport-3-hours/",
+      "source": "Simple Flying",
+      "author": "Paul Hartley",
+      "published_at": "2026-12-07T20:07:57Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/turkish_airlines_centered_1920x1080.jpg"
+    },
+    {
+      "title": "5 Reasons Why Old Aircraft Are Still Extremely Valuable To Airlines",
+      "description": "Commercial aviation is constantly looking toward the future, with airlines investing billions of dollars in next-generation aircraft such as the Airbus A350 and Boeing 787 . Yet some of the world's largest airlines continue to extract considerable value from aircraft manufactured more than a…",
+      "url": "https://simpleflying.com/why-old-aircraft-extremely-valuable-airlines/",
+      "source": "Simple Flying",
+      "author": "Paul Hartley",
+      "published_at": "2026-12-07T20:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/valueable.png"
+    },
+    {
+      "title": "The Aircraft Set To Replace Delta Air Lines' Boeing 717s",
+      "description": "In a world where airlines are trying to be as efficient and economical as possible, carriers prefer to operate a fleet of new and modern aircraft, giving them the operational advantages newer jets have to offer, but also bragging rights about maintaining a young average fleet age.",
+      "url": "https://simpleflying.com/the-aircraft-set-replacing-delta-air-lines-boeing-717-fleet/",
+      "source": "Simple Flying",
+      "author": "Simple Flying Staff",
+      "published_at": "2026-12-07T18:30:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/10/retirement.jpg"
+    },
+    {
+      "title": "Air Canada Slashes Flights On 16-Hour Nonstop Route: See Map Now",
+      "description": "Air Canada has made significant changes to its ultra-long-haul route from Vancouver to Bangkok. The link, timed at over 16 hours, will now be seasonal, with all flights between June and October 2027 removed.",
+      "url": "https://simpleflying.com/air-canada-slashes-flights-on-16-hour-nonstop-route/",
+      "source": "Simple Flying",
+      "author": "James Pearson",
+      "published_at": "2026-12-07T18:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/111-enhanced_cropped.jpg"
+    },
+    {
+      "title": "FAA Examining 11 Rules to Streamline Commercial Space Activity",
+      "description": "The FAA is now considering 11 proposed changes to its Part 450 space launch and reentry license regulations as it seeks to enable 10,000 commercial space operations annually by 2035. The modifications are intended to streamline the licensing process for companies such as SpaceX and Blue Origin.…",
+      "url": "https://www.flyingmag.com/faa-11-rules-streamline-commercial-spaceflight/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-07T17:16:49Z",
+      "image": null
+    },
+    {
+      "title": "The Slowdown Speed That Triggers The Boeing 777X's Wings' Automatic Folding After Landing",
+      "description": "The Boeing 777X is set to be the first commercial airliner to introduce folding wingtips as a way to benefit from improved aerodynamic efficiency while remaining compliant with airport wingspan regulations. Folding wingtips come with weight penalties, added complexity, higher costs, and,…",
+      "url": "https://simpleflying.com/slowdown-speed-triggers-boeing-777x-wings-fold-automatically-landing/",
+      "source": "Simple Flying",
+      "author": "Aaron Spray",
+      "published_at": "2026-12-07T17:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796418733621.png"
+    },
+    {
+      "title": "Coming Soon: This Iconic Airport Is Opening A Rooftop Wedding Venue In 2 Years",
+      "description": "A tropical glasshouse area is coming to Singapore Changi Airport (SIN) Terminal 3 in Q3 2028. It will be called 1-Conserva³. Also included will be up to 10 dining and lifestyle concepts across three levels, featuring a café garden, bars and a rooftop glasshouse. The space will also have the ability…",
+      "url": "https://simpleflying.com/singapore-changi-airport-rooftop-wedding-venue/",
+      "source": "Simple Flying",
+      "author": "Louis Hardiman",
+      "published_at": "2026-12-07T16:37:35Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/download.jpg"
+    },
+    {
+      "title": "How This New Mega Airport Will Change An Entire Continent",
+      "description": "Africa remains one of the most challenging aviation markets in the world. While the continent is the second largest in the world in both overall size and population, Africa accounts for only around 2% of commercial air traffic , per Business Insider. According to IATA, Africa's aviation market is…",
+      "url": "https://simpleflying.com/how-new-mega-airport-will-change-entire-continent/",
+      "source": "Simple Flying",
+      "author": "Nick Pisters",
+      "published_at": "2026-12-07T16:07:01Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/how-this-new-mega-airport-will-change-an-entire-continent.jpg"
+    },
+    {
+      "title": "It Happened Again: Why The Boeing 767 Is Susceptible To Fuselage Wrinkling On Hard Landings",
+      "description": "In November, the Irish Air Accident Investigation Unit (AAIU) released its final report on a 2020 incident involving a Boeing 767-300ER experiencing a hard landing and suffering visible buckling in its upper fuselage. It also raises the question of how susceptible the Boeing 767 is to such buckling…",
+      "url": "https://simpleflying.com/why-boeing-767-susceptible-fuselage-wrinkling-hard-landings/",
+      "source": "Simple Flying",
+      "author": "Aaron Spray",
+      "published_at": "2026-12-07T16:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/omni_air_international_boeing_767-200er_carrying_alaska_air_national_guardsmen_deploying_from_joint_base_elmendorf-richardson.jpg"
+    },
+    {
+      "title": "This 2026 Cirrus SF50 G3 Arrivée Vision Jet Is a Nearly New, Mission-Ready ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 2026 Cirrus SF50 G3 Arrivée Vision…",
+      "url": "https://www.flyingmag.com/this-2026-cirrus-sf50-g3-arrivee-vision-jet-is-a-nearly-new-mission-ready-aircraftforsale-top-pick/",
+      "source": "Flying Magazine",
+      "author": "Jonathan Welsh",
+      "published_at": "2026-12-07T14:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261204_142312.jpg?w=1024"
+    },
+    {
+      "title": "Midwest ATC Keeps U.S. Airspace Safe 24/7",
+      "description": "Whether you’re arriving at a busy airport or a small community airfield, the calm voice in the tower is there to keep traffic moving safely and efficiently. What many pilots may not realize is that the controller might not work directly for the FAA. Air traffic control (ATC) services in the United…",
+      "url": "https://www.flyingmag.com/midwest-atc-keeps-u-s-airspace-safe-24-7/",
+      "source": "Flying Magazine",
+      "author": "Grant Boyd",
+      "published_at": "2026-12-07T13:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
+    },
+    {
+      "title": "Archer Aviation Layoffs Decimate Wisk Aero",
+      "description": "Updated Monday, December 7 at 2:15 p.m. EST to reflect that Archer disputes employee estimates of workforce reductions at Wisk. Electric and autonomous aircraft developer Archer Aviation is cutting about 20 percent of its workforce following its acquisition of Wisk Aero, SkyGrid, and Insitu from…",
+      "url": "https://www.flyingmag.com/archer-aviation-layoffs-decimate-wisk-aero/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-05T14:00:00Z",
+      "image": null
+    },
     {
       "title": "Piper Cherokee Crash Near Grand Canyon Kills 3",
       "description": "A Piper PA-28-180 Cherokee crashed Thursday near the Grand Canyon in Arizona, killing the pilot and both passengers, according to the FAA. The agency said the piston single collided with terrain for unknown reasons near Valle, Arizona, about 50 miles northwest of Flagstaff, around 6:25 p.m. MST.…",
@@ -11,69 +128,6 @@
       "author": "Jack Daleo",
       "published_at": "2026-12-04T19:13:22Z",
       "image": null
-    },
-    {
-      "title": "Breeze Airways Launches 11 New Routes From 3 Busiest Airports: See Full List Now",
-      "description": "Breeze Airways continues to expand its network across the United States , as the low-cost carrier offers nonstop services between secondary airports. The airline 's three busiest airports , Tampa International Airport (TPA), Raleigh-Durham (RDU) and Orlando International Airport (MCO), are all set…",
-      "url": "https://simpleflying.com/breeze-airways-launches-11-new-routes-from-3-busiest-airports/",
-      "source": "Simple Flying",
-      "author": "Aaron Bailey",
-      "published_at": "2026-12-04T19:07:14Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/breeze-airways-raleigh-durham-landing-golden-hour.jpg"
-    },
-    {
-      "title": "The 1981 Decision That Forced Boeing To Rework The Cockpits Of 30 Early 767s",
-      "description": "When Boeing launched its widebody 767 jet in 1978, the flight deck was built for a three-person cockpit that would include the flight engineer in addition to the captain and first officer. The choice was largely a product of union pressures at the time, even though Boeing was already designing a…",
-      "url": "https://simpleflying.com/1981-decision-forced-boeing-rework-cockpit-30-early-767s/",
-      "source": "Simple Flying",
-      "author": "Luke Diaz",
-      "published_at": "2026-12-04T19:00:21Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing-767-factory.png"
-    },
-    {
-      "title": "American Airlines Airbus A319 Emergency Diverts After A/C Pumps 104-Degree Air Into Cabin",
-      "description": "An American Airlines flight was forced to divert to Indianapolis when the Airbus A319's air conditioning malfunctioned. This forced 104°F (40°C) hot air into the cabin , making the experience unpleasant for many passengers. This led the pilots to divert out of an abundance of caution, veering away…",
-      "url": "https://simpleflying.com/american-airlines-airbus-a319-emergency-diverts-ac-pumps-104-degree-air-cabin/",
-      "source": "Simple Flying",
-      "author": "Aaron Bailey",
-      "published_at": "2026-12-04T18:18:16Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-airbus-a319-100-at-golden-hour.jpg"
-    },
-    {
-      "title": "How Much Fuel Will Hawaiian Airlines Save By Swapping Out Its Old Boeing 717s With Alaska's 737s?",
-      "description": "How much fuel Hawaiian Airlines (HA) will save by replacing its aging Boeing 717s with Boeing 737-800s from Alaska Airlines (AS) is a straightforward question with no simple bottom-line number. Alaska Air Group has not published an official fuel-savings estimate for the swap, and in short-haul…",
-      "url": "https://simpleflying.com/how-much-fuel-hawaiian-airlines-save-swapping-out-old-boeing-717s-alaska-737s/",
-      "source": "Simple Flying",
-      "author": "Jacob Johnson",
-      "published_at": "2026-12-04T17:01:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/hawaiian-737.png"
-    },
-    {
-      "title": "United Airlines Flies Hundreds Of Kids To The \"North Pole\" On 13 Fantasy Flights Worldwide",
-      "description": "United Airlines is bringing holiday cheer to deserving children and their families through fantasy flights to the \"North Pole.\" Over 1,600 United employees volunteer their time, transforming airport gates and hangars into winter wonderlands for the children. These areas are completed with holiday…",
-      "url": "https://simpleflying.com/united-airlines-fantasy-flights-north-pole-2026/",
-      "source": "Simple Flying",
-      "author": "Louis Hardiman",
-      "published_at": "2026-12-04T17:00:54Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/fantasy-flight-iah-20251213_arizpe_2232-enhanced-1796400489508.jpg"
-    },
-    {
-      "title": "Why Up To 10 Nearly-New Airbus A220s Will Be Scrapped In 2027",
-      "description": "Florida-based aviation aftermarket specialist GA Telesis announced earlier this week that it has acquired its first Airbus A220-300 for dismantling. The aircraft, previously owned by EgyptAir before joining Breeze Airways' fleet, is less than seven years old. More significantly, the company says…",
-      "url": "https://simpleflying.com/why-up-to-10-nearly-new-airbus-a220s-will-be-scrapped-in-2027/",
-      "source": "Simple Flying",
-      "author": "Paul Hartley",
-      "published_at": "2026-12-04T16:31:34Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/egyptair_a220_1920x1080-1.jpg"
-    },
-    {
-      "title": "Snowplanes & Northern Lights: Alaska Airlines Unveils Its 10th Annual Holiday Sweater",
-      "description": "Alaska Airlines has once again announced a holiday sweater now for sale. The announcement marks the 10th year of the airline's festive jumpers, which it calls its \"coziest tradition.\" The design brings together the airline's heritage, ambitions, and Alaskan imagery.",
-      "url": "https://simpleflying.com/alaska-airlines-10th-holiday-sweater-2026/",
-      "source": "Simple Flying",
-      "author": "Louis Hardiman",
-      "published_at": "2026-12-04T16:02:59Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/20261124_as_holiday_sweater_0278-e1796347294745-enhanced-1796397671976.jpg"
     },
     {
       "title": "This 1941 Boeing-Stearman PT-17 is a Golden Age ‘AircraftForSale’ Top Pick",
@@ -94,48 +148,12 @@
       "image": null
     },
     {
-      "title": "Last-Minute Holiday Gift Guide for Pilots and Aviation Enthusiasts",
-      "description": "Whether your pilot is just starting ground school or already planning their next avionics upgrade, FLYING’s 2026 holiday gift guide has something to make their season brighter. We’ve rounded up gear, gadgets, and gifts for every stage of the flying journey: training courses for the student working…",
-      "url": "https://www.flyingmag.com/last-minute-holiday-gift-guide-for-pilots-and-aviation-enthusiasts/",
-      "source": "Flying Magazine",
-      "author": "FLYING Staff",
-      "published_at": "2026-12-04T13:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/AviatorPro-FLYING-dark.png?w=1024"
-    },
-    {
       "title": "AOPA asks for delay on Falcon Field landing fees vote",
       "description": "AOPA is asking the Mesa City Council to delay a vote scheduled for December 8 to implement a revised landing fee structure at Falcon Field in Arizona.",
       "url": "https://www.aopa.org/news-and-media/all-news/2026/december/03/aopa-asks-for-delay-on-falcon-field-landing-fees-vote?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-04T02:30:33Z",
-      "image": null
-    },
-    {
-      "title": "NTSB: Helicopters Were Flying Close Before Oregon Midair Collision",
-      "description": "The National Transportation Safety Board is sifting through the eyewitness accounts of the midair collision between two helicopters near McMinnville Municipal Airport (KMMV) in Oregon in October. Witnesses said the aircraft were at approximately the same altitude before impact and flying in “close…",
-      "url": "https://www.flyingmag.com/ntsb-helicopters-flying-close-oregon-midair/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-03T21:30:00Z",
-      "image": null
-    },
-    {
-      "title": "Boeing Takes Largest Share of Electric and Autonomous Air Taxi Firm Archer",
-      "description": "Boeing is now the largest shareholder of Archer Aviation, the developer of electric vertical takeoff and landing (eVTOL) and autonomous aircraft as well as aviation-specific artificial intelligence technology. Boeing in August agreed to sell its Wisk Aero, SkyGrid, and Insitu businesses to Archer…",
-      "url": "https://www.flyingmag.com/boeing-share-electric-autonomous-air-taxi-archer/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-03T17:00:00Z",
-      "image": null
-    },
-    {
-      "title": "Family Files Lawsuit in Fatal TV News Helicopter Crash",
-      "description": "The family of a Los Angeles television reporter killed in a news helicopter crash has filed a wrongful-death lawsuit against the aircraft’s owner, maintenance provider, and engine manufacturer, alleging a history of mechanical issues and a failure to provide a safe aircraft. The accident happened…",
-      "url": "https://www.flyingmag.com/family-files-lawsuit-in-fatal-tv-news-helicopter-crash/",
-      "source": "Flying Magazine",
-      "author": "Meg Godlewski",
-      "published_at": "2026-12-03T15:00:00Z",
       "image": null
     }
   ]
