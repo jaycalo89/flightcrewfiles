@@ -1,16 +1,115 @@
 {
-  "generated_at": "2026-12-09T03:52:25.443171+00:00",
+  "generated_at": "2026-12-09T19:25:40.164501+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 18,
+  "count": 19,
   "articles": [
     {
-      "title": "How United Airlines Is Out-Seating Its Business Class Competitor On Its Own Flagship SFO Route",
-      "description": "The battle between United and Singapore Airlines on the high-profile route between San Francisco International Airport (SFO) and Singapore Changi Airport (SIN) has traditionally been viewed as a contest of prestige. Singapore Airlines has historically held the better reputation advantage through…",
-      "url": "https://simpleflying.com/how-united-airlines-outseating-business-class-competitor-on-own-flagship-sfo-route/",
+      "title": "70,000 Square Feet: Southwest Airlines Plans The Largest Airline Lounge In The Americas",
+      "description": "Southwest Airlines , on Wednesday, announced that the Southwest Icon Lounge will be located in the Concourse C central mezzanine at Denver International Airport (DEN). The planned size is 70,000 square feet (6,500 square meters), making it the largest airline lounge in the Americas.",
+      "url": "https://simpleflying.com/70000-square-feet-southwest-airlines-plans-the-largest-airline-lounge-in-the-americas/",
       "source": "Simple Flying",
-      "author": "Steven Walker",
-      "published_at": "2026-12-09T02:45:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/how-united-airlines-is-out-seating-its-business-class-competitor-on-its-own-flagship-sfo-route.jpg"
+      "author": "Louis Hardiman",
+      "published_at": "2026-12-09T17:34:28Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/894-southwest-airlines-boeing-737-700-robin-guess-_-shutterstock.jpg"
+    },
+    {
+      "title": "This 1965 Piper PA-32-260 Cherokee Six Is a No-Nonsense, Heavy-Hauling ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1965 Piper PA-32-260 Cherokee Six.…",
+      "url": "https://www.flyingmag.com/this-1965-piper-pa-32-260-cherokee-six-is-a-no-nonsense-heavy-hauling-aircraftforsale-top-pick/",
+      "source": "Flying Magazine",
+      "author": "Jonathan Welsh",
+      "published_at": "2026-12-09T17:30:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261208_161858.jpg?w=1024"
+    },
+    {
+      "title": "31,629 Departures: How America's 20 Busiest Airports Handled The Day Before Thanksgiving",
+      "description": "On November 25, the day before Thanksgiving, a total of 31,629 flights departed from airports across the US, 7.9% more than the 29,312 departures recorded on a regular Wednesday. Interestingly, while Chicago O'Hare International Airport (ORD) was the busiest airport in terms of departures, handling…",
+      "url": "https://simpleflying.com/busiest-us-airports-day-before-thanksgiving/",
+      "source": "Simple Flying",
+      "author": "Nick Pisters",
+      "published_at": "2026-12-09T17:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796416507218.png"
+    },
+    {
+      "title": "Air Canada Adds 1st-Ever Boeing 787-10 Routes: See Full List Now",
+      "description": "Air Canada has many aircraft on order, including the Boeing 787-10 . An order for the largest so-called Dreamliner was placed in 2023. Now, 14 airframes are on firm order , with options for another 12. The first example was due to arrive in 2025, which was delayed to 2026, and again to early 2027.",
+      "url": "https://simpleflying.com/air-canada-adds-1st-ever-boeing-787-10-routes/",
+      "source": "Simple Flying",
+      "author": "James Pearson",
+      "published_at": "2026-12-09T15:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-canada-787-10-on-the-ground-mock-up1.jpeg"
+    },
+    {
+      "title": "8 European Airports Ranked By Airline Charges Per Passenger",
+      "description": "Data from GP Aviation Intelligence reveals the hefty charges that airlines have to pay per passenger at some of Europe's biggest airports, which in turn translate into the passenger's ticket price. The aviation analytics site collected arrival and departure charges for eight airports, based on an…",
+      "url": "https://simpleflying.com/8-european-airports-airline-charged-passenger-budapest-biggest-turnaround-top-list/",
+      "source": "Simple Flying",
+      "author": "Louis Hardiman",
+      "published_at": "2026-12-09T15:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796067603481.png"
+    },
+    {
+      "title": "Pilot Union Opposes Embraer’s Auto Takeoff System",
+      "description": "The world’s largest airline pilots union opposes FAA certification of an automated takeoff system that Brazilian manufacturer Embraer designed for the E195-E2, the largest member of its E2 regional twinjet family. The FAA in October proposed special conditions for the Embraer Auto Takeoff System…",
+      "url": "https://www.flyingmag.com/alpa-opposes-embraer-automated-takeoff-system/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-09T15:00:00Z",
+      "image": null
+    },
+    {
+      "title": "Emirates Unveils Rare A380 Flight To World's 111th-Busiest Airport: See Map Now",
+      "description": "Emirates is by far the world's largest Airbus A380 operator, with a fleet of 117 double-deckers, according to ch-aviation . The UAE flag carrier regularly deploys the aircraft on some of its busiest routes, including services to London Heathrow, Paris Charles de Gaulle, Bangkok, Manchester, Sydney,…",
+      "url": "https://simpleflying.com/emirates-unveils-rare-a380-flight-to-worlds-111th-busiest-airport/",
+      "source": "Simple Flying",
+      "author": "Prachi Patel",
+      "published_at": "2026-12-09T14:31:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/786-emirates-airbus-a380-kamilpetran-_-shutterstock-1.jpg"
+    },
+    {
+      "title": "15,000 JAL Flyers Hit As Software Glitch Triggers Chaos At Japanese Airports",
+      "description": "Japanese air travelers faced a day of disruption this Wednesday as a software outage led to widespread delays and cancelations at airports around the country. The issues primarily stemmed from glitches in Amadeus software, which is used by airlines and airports to run boarding and baggage systems.…",
+      "url": "https://simpleflying.com/japan-flight-disruption-cancelations-amadeus-software-issue/",
+      "source": "Simple Flying",
+      "author": "Jake Hardiman",
+      "published_at": "2026-12-09T14:28:05Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/406-japan-airlines-boeing-777-300-fasttailwind-_-shutterstock.jpg"
+    },
+    {
+      "title": "Will the FAA Penalize Pilots Caught in Ground Stop Without Flight Following?",
+      "description": "Question: I am a student pilot, and I happened to be in the air the afternoon of November 13 when the FAA enacted a ground stop. I took off from a nontowered airport and was on a cross-country flight. I didn’t have flight following because ATC was too busy. I didn’t learn about the ground stop…",
+      "url": "https://www.flyingmag.com/will-the-faa-penalize-pilots-caught-in-ground-stop-without-flight-following/",
+      "source": "Flying Magazine",
+      "author": "Meg Godlewski",
+      "published_at": "2026-12-09T14:00:00Z",
+      "image": null
+    },
+    {
+      "title": "Retiring A350s Already!? Malaysia Airlines Chooses Dreamliners For Next Widebodies",
+      "description": "Malaysia Airlines has put pen to paper with US planemaker Boeing on a deal for up to 16 787-10 Dreamliner aircraft.",
+      "url": "https://simpleflying.com/video/retiring-a350s-already-malaysia-airlines-chooses-dreamliners-for-next-widebodies/",
+      "source": "Simple Flying",
+      "author": "Chris Loh",
+      "published_at": "2026-12-09T13:29:20Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/787-malaysia.jpg"
+    },
+    {
+      "title": "Tight Fit? Frontier Airlines Flies Its Airbus A320neos With 186 Seats & No Recline",
+      "description": "With 186 economy seats, none of which recline, Frontier Airlines' Airbus A320neos feature one of the most stripped-back cabin configurations in the United States. No seatback entertainment screens, no Wi-Fi, and no in-seat power outlets have traditionally characterized the onboard experience,…",
+      "url": "https://simpleflying.com/frontier-airlines-flies-airbus-a320neos-186-seats-no-recline/",
+      "source": "Simple Flying",
+      "author": "Viviana Tarnowska",
+      "published_at": "2026-12-09T13:24:59Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796249082687.png"
+    },
+    {
+      "title": "Pilots Must Embrace the Mandatory Moments",
+      "description": "A.G. Lamplugh , a pioneering British pilot who became a top insurance underwriter, famously said in the 1930s, “Aviation in itself is not inherently dangerous. But to an even greater degree than the sea, it is terribly unforgiving of any carelessness, incapacity, or neglect.” I’m going to talk…",
+      "url": "https://www.flyingmag.com/pilots-must-embrace-the-mandatory-moments/",
+      "source": "Flying Magazine",
+      "author": "Martha Lunken",
+      "published_at": "2026-12-09T13:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
     },
     {
       "title": "Safety bill mandates ADS-B In, bars ADS-B-based airport fees",
@@ -22,42 +121,6 @@
       "image": null
     },
     {
-      "title": "Qantas Launches 3 New Long-Haul Boeing 787 Routes: See Full List Now",
-      "description": "Australia 's largest airline , Qantas , will begin three new international routes with the Boeing 787-9 . The carrier is gearing up to start flying from Sydney Kingsford Smith Airport (SYD) to Harry Reid International Airport (LAS) this December, Cape Town International Airport (CPT) by next…",
-      "url": "https://simpleflying.com/qantas-3-new-long-haul-boeing-787-routes/",
-      "source": "Simple Flying",
-      "author": "Aaron Bailey",
-      "published_at": "2026-12-09T00:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2400013027-golden_cropped.jpg"
-    },
-    {
-      "title": "How American Airlines Carries The Most Passengers In The US But Isn’t The Most Profitable",
-      "description": "Moving more travelers than any rival carrier in the United States ought to put an airline at the top of the industry profit table, but American Airlines sits far behind Delta Air Lines and United Airlines on the bottom line. Across nine domestic hubs, the carrier boarded roughly 224 million…",
-      "url": "https://simpleflying.com/how-american-airlines-carries-most-passengers-us-isnt-most-pofitable/",
-      "source": "Simple Flying",
-      "author": "Jacob Johnson",
-      "published_at": "2026-12-09T00:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218760608.jpg"
-    },
-    {
-      "title": "The Airline Spending $400 Million On New Boeing 787 Business Class Suites",
-      "description": "LOT Polish Airlines is retrofitting its widebody fleet with new interiors. This is a big deal because LOT's current business class cabin features older seats in a six-abreast layout, so this will represent a major upgrade in the airline's long-haul product offering. Most European airlines today…",
-      "url": "https://simpleflying.com/airline-spending-400-million-on-new-boeing-787-business-class-suites/",
-      "source": "Simple Flying",
-      "author": "Daniel S Osipov",
-      "published_at": "2026-12-08T22:30:20Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/787-business-class-suites.png"
-    },
-    {
-      "title": "JetBlue ‘BlueFirst’ Takes Flight Today As First-Class Cabin Expands To 39 Routes By April",
-      "description": "JetBlue has officially launched BlueFirst , its long-awaited domestic first-class product, with today's inaugural revenue flight connecting Boston Logan International Airport (BOS) and Fort Lauderdale-Hollywood International Airport (FLL). The airline is planning to introduce its new premium cabin…",
-      "url": "https://simpleflying.com/jetblue-bluefirst-takes-flight-as-first-class-cabin-expands-to-39-routes/",
-      "source": "Simple Flying",
-      "author": "Paul Hartley",
-      "published_at": "2026-12-08T22:18:27Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/jetblue_a320_1920x1080-1.jpg"
-    },
-    {
       "title": "Jeppesen ForeFlight Adds Optimized Crew Tracking Solution",
       "description": "Jeppesen ForeFlight on Tuesday introduced an add-on for its Jeppesen Crew Tracking solution that is designed to make airline operations control centers (OCC) more resilient to crew disruptions using automation. The new Jeppesen Crew Tracking Optimizer will let OCCs compare operational tradeoffs and…",
       "url": "https://www.flyingmag.com/jeppesen-foreflight-optimized-crew-tracking/",
@@ -65,24 +128,6 @@
       "author": "Jack Daleo",
       "published_at": "2026-12-08T20:30:00Z",
       "image": null
-    },
-    {
-      "title": "5,785 Miles: Japan Airlines 787 To Link Phoenix & Tokyo As PHX Welcomes 3rd Asian Airline In 2 Years",
-      "description": "Japan Airlines ( JAL ) is preparing to launch its first-ever nonstop service between Tokyo Narita International Airport (NRT) and Phoenix Sky Harbor International Airport (PHX), marking another significant development in the Arizona airport's rapidly expanding transpacific network. The daily Boeing…",
-      "url": "https://simpleflying.com/japan-airlines-787-phoenix-tokyo-3rd-asian-airline-2-years/",
-      "source": "Simple Flying",
-      "author": "Victoria Agronsky",
-      "published_at": "2026-12-08T19:38:45Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2392546121_cropped.jpg"
-    },
-    {
-      "title": "Why Airbus Is Quietly Selling Its $366 Million A350-1000 For Nearly Half Off In 2026",
-      "description": "Commercial aviation will forever be affected by complex financial dynamics that remain entirely hidden from the average passenger. At the center of this world sits the Airbus A350-1000, a premier widebody aircraft designed to conquer high-capacity international routes. The public sticker price…",
-      "url": "https://simpleflying.com/airbus-selling-366-million-a350-1000-nearly-half-off-2026/",
-      "source": "Simple Flying",
-      "author": "Jacob Johnson",
-      "published_at": "2026-12-08T19:11:41Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/why-airbus-is-quietly-selling-its-366-million-a350-1000-for-nearly-half-off-in-2026.jpg"
     },
     {
       "title": "Aircraft Maintenance: Building a 'fly-away' tool kit",
@@ -94,39 +139,12 @@
       "image": null
     },
     {
-      "title": "American Airlines Starts 5 New Nonstop Routes Next Week: See Full List Now",
-      "description": "American Airlines will launch or restart five routes on December 17 and 19 , in the run-up to Christmas with all the extra demand surrounding that festive occasion. They are the subject of this article, with flights from three major hubs: Chicago O'Hare, Miami, and Phoenix.",
-      "url": "https://simpleflying.com/american-airlines-starts-5-new-nonstop-routes-next-week/",
-      "source": "Simple Flying",
-      "author": "James Pearson",
-      "published_at": "2026-12-08T19:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/aa-787-8-enhanced_cropped.jpg"
-    },
-    {
       "title": "San Bernardino County Buys eVTOL Aircraft for EMS",
       "description": "The San Bernardino County Fire Protection District (County Fire) on Tuesday became the first U.S. fire department to purchase an electric vertical takeoff and landing (eVTOL) aircraft for emergency medical response (EMS) and delivery of critical supplies. County Fire’s acquisition of a single-seat…",
       "url": "https://www.flyingmag.com/san-bernardino-evtol-aircraft-for-ems-medical/",
       "source": "Flying Magazine",
       "author": "Jack Daleo",
       "published_at": "2026-12-08T18:30:00Z",
-      "image": null
-    },
-    {
-      "title": "This 1979 Mooney M20K 231 Is a Speedy, Fuel-Sipping ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1979 Mooney M20K 231. Mooney’s series…",
-      "url": "https://www.flyingmag.com/this-1979-mooney-m20k-231-is-a-speedy-fuel-sipping-aircraftforsale-top-pick/",
-      "source": "Flying Magazine",
-      "author": "Jonathan Welsh",
-      "published_at": "2026-12-08T16:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261207_233117_dc05d1.jpg?w=847"
-    },
-    {
-      "title": "Airbus Believes Hydrogen Could Power Large Single-Aisle Aircraft",
-      "description": "Airbus said Monday that it plans to build and test a hydrogen-powered motor that could one day propel large single-aisle commercial aircraft. In 2024, the manufacturer partnered with Japan’s Toshiba to co-design a two megawatt-class, superconducting hydrogen-powered motor concept. The partners…",
-      "url": "https://www.flyingmag.com/airbus-hydrogen-large-single-aisle-aircraft/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-08T14:00:00Z",
       "image": null
     },
     {
@@ -145,15 +163,6 @@
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-07T22:35:06Z",
-      "image": null
-    },
-    {
-      "title": "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon",
-      "description": "The National Transportation Safety Board has released the preliminary report on the crash of a single-engine Piper Comanche near the North Rim of the Grand Canyon in Arizona that killed three people in November. According to a family member of one of the victims, the three occupants of the aircraft…",
-      "url": "https://www.flyingmag.com/ntsb-releases-preliminary-report-on-fatal-piper-comanche-crash-near-grand-canyon/",
-      "source": "Flying Magazine",
-      "author": "Meg Godlewski",
-      "published_at": "2026-12-07T21:15:00Z",
       "image": null
     },
     {

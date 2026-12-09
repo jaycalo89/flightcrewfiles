@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:52:31.026641+00:00",
+  "generated_at": "2026-12-09T19:25:47.276711+00:00",
   "count": 8,
   "sources": [
     "Hacker News",
@@ -18,7 +18,7 @@
       "title": "Why do we still dial raw frequencies into our radios?",
       "url": "https://aviation.stackexchange.com/questions/116736/why-do-we-still-dial-raw-frequencies-into-our-radios",
       "points": 0,
-      "num_comments": 3,
+      "num_comments": 4,
       "source": "Aviation Stack Exchange",
       "created_utc": 1796509674
     },
@@ -49,7 +49,7 @@
     {
       "title": "How to design a wing without flutter?",
       "url": "https://aviation.stackexchange.com/questions/116727/how-to-design-a-wing-without-flutter",
-      "points": 6,
+      "points": 7,
       "num_comments": 1,
       "source": "Aviation Stack Exchange",
       "created_utc": 1796228510
