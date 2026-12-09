@@ -1,150 +1,159 @@
 {
-  "generated_at": "2026-12-07T20:21:49.596466+00:00",
+  "generated_at": "2026-12-09T03:52:25.443171+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 17,
+  "count": 18,
   "articles": [
     {
-      "title": "United Airlines Launches 3 New International Routes From Major Hub: See Full List Now",
-      "description": "United Airlines , the world's largest carrier by fleet size, has revealed three new routes that the carrier will serve from its Washington Dulles International Airport (IAD) hub . The airline's expansion from this East Coast airport will provide three new narrowbody routes to Canada and Costa Rica,…",
-      "url": "https://simpleflying.com/united-airlines-launches-3-new-international-routes-from-major-hub/",
+      "title": "How United Airlines Is Out-Seating Its Business Class Competitor On Its Own Flagship SFO Route",
+      "description": "The battle between United and Singapore Airlines on the high-profile route between San Francisco International Airport (SFO) and Singapore Changi Airport (SIN) has traditionally been viewed as a contest of prestige. Singapore Airlines has historically held the better reputation advantage through…",
+      "url": "https://simpleflying.com/how-united-airlines-outseating-business-class-competitor-on-own-flagship-sfo-route/",
+      "source": "Simple Flying",
+      "author": "Steven Walker",
+      "published_at": "2026-12-09T02:45:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/how-united-airlines-is-out-seating-its-business-class-competitor-on-its-own-flagship-sfo-route.jpg"
+    },
+    {
+      "title": "Safety bill mandates ADS-B In, bars ADS-B-based airport fees",
+      "description": "House and Senate leaders on December 7 announced an agreement on a final aviation safety bill that reconciles the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act and the Senate's Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act.",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/safety-bill-mandates-ads-b-in-bars-ads-b-based-airport-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "source": "AOPA",
+      "author": null,
+      "published_at": "2026-12-09T00:42:25Z",
+      "image": null
+    },
+    {
+      "title": "Qantas Launches 3 New Long-Haul Boeing 787 Routes: See Full List Now",
+      "description": "Australia 's largest airline , Qantas , will begin three new international routes with the Boeing 787-9 . The carrier is gearing up to start flying from Sydney Kingsford Smith Airport (SYD) to Harry Reid International Airport (LAS) this December, Cape Town International Airport (CPT) by next…",
+      "url": "https://simpleflying.com/qantas-3-new-long-haul-boeing-787-routes/",
       "source": "Simple Flying",
       "author": "Aaron Bailey",
-      "published_at": "2026-12-07T20:15:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/008-united-airlines-boeing-737-max-8-mkphoto12-_-shutterstock.jpg"
+      "published_at": "2026-12-09T00:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2400013027-golden_cropped.jpg"
     },
     {
-      "title": "Bomb Threat On Turkish Airlines Flight Shuts Down Major Airport For 3+ Hours",
-      "description": "A bomb threat against a Turkish Airlines flight forced the temporary closure of Zagreb Airport (ZAG) on Monday, leaving passengers stranded and disrupting the operations of at least eight airlines. AP News reports that the Croatian capital's airport suspended commercial flights for more than three…",
-      "url": "https://simpleflying.com/bomb-threat-turkish-airlines-shuts-down-airport-3-hours/",
+      "title": "How American Airlines Carries The Most Passengers In The US But Isn’t The Most Profitable",
+      "description": "Moving more travelers than any rival carrier in the United States ought to put an airline at the top of the industry profit table, but American Airlines sits far behind Delta Air Lines and United Airlines on the bottom line. Across nine domestic hubs, the carrier boarded roughly 224 million…",
+      "url": "https://simpleflying.com/how-american-airlines-carries-most-passengers-us-isnt-most-pofitable/",
+      "source": "Simple Flying",
+      "author": "Jacob Johnson",
+      "published_at": "2026-12-09T00:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218760608.jpg"
+    },
+    {
+      "title": "The Airline Spending $400 Million On New Boeing 787 Business Class Suites",
+      "description": "LOT Polish Airlines is retrofitting its widebody fleet with new interiors. This is a big deal because LOT's current business class cabin features older seats in a six-abreast layout, so this will represent a major upgrade in the airline's long-haul product offering. Most European airlines today…",
+      "url": "https://simpleflying.com/airline-spending-400-million-on-new-boeing-787-business-class-suites/",
+      "source": "Simple Flying",
+      "author": "Daniel S Osipov",
+      "published_at": "2026-12-08T22:30:20Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/787-business-class-suites.png"
+    },
+    {
+      "title": "JetBlue ‘BlueFirst’ Takes Flight Today As First-Class Cabin Expands To 39 Routes By April",
+      "description": "JetBlue has officially launched BlueFirst , its long-awaited domestic first-class product, with today's inaugural revenue flight connecting Boston Logan International Airport (BOS) and Fort Lauderdale-Hollywood International Airport (FLL). The airline is planning to introduce its new premium cabin…",
+      "url": "https://simpleflying.com/jetblue-bluefirst-takes-flight-as-first-class-cabin-expands-to-39-routes/",
       "source": "Simple Flying",
       "author": "Paul Hartley",
-      "published_at": "2026-12-07T20:07:57Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/turkish_airlines_centered_1920x1080.jpg"
+      "published_at": "2026-12-08T22:18:27Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/jetblue_a320_1920x1080-1.jpg"
     },
     {
-      "title": "5 Reasons Why Old Aircraft Are Still Extremely Valuable To Airlines",
-      "description": "Commercial aviation is constantly looking toward the future, with airlines investing billions of dollars in next-generation aircraft such as the Airbus A350 and Boeing 787 . Yet some of the world's largest airlines continue to extract considerable value from aircraft manufactured more than a…",
-      "url": "https://simpleflying.com/why-old-aircraft-extremely-valuable-airlines/",
+      "title": "Jeppesen ForeFlight Adds Optimized Crew Tracking Solution",
+      "description": "Jeppesen ForeFlight on Tuesday introduced an add-on for its Jeppesen Crew Tracking solution that is designed to make airline operations control centers (OCC) more resilient to crew disruptions using automation. The new Jeppesen Crew Tracking Optimizer will let OCCs compare operational tradeoffs and…",
+      "url": "https://www.flyingmag.com/jeppesen-foreflight-optimized-crew-tracking/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-08T20:30:00Z",
+      "image": null
+    },
+    {
+      "title": "5,785 Miles: Japan Airlines 787 To Link Phoenix & Tokyo As PHX Welcomes 3rd Asian Airline In 2 Years",
+      "description": "Japan Airlines ( JAL ) is preparing to launch its first-ever nonstop service between Tokyo Narita International Airport (NRT) and Phoenix Sky Harbor International Airport (PHX), marking another significant development in the Arizona airport's rapidly expanding transpacific network. The daily Boeing…",
+      "url": "https://simpleflying.com/japan-airlines-787-phoenix-tokyo-3rd-asian-airline-2-years/",
       "source": "Simple Flying",
-      "author": "Paul Hartley",
-      "published_at": "2026-12-07T20:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/valueable.png"
+      "author": "Victoria Agronsky",
+      "published_at": "2026-12-08T19:38:45Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2392546121_cropped.jpg"
     },
     {
-      "title": "The Aircraft Set To Replace Delta Air Lines' Boeing 717s",
-      "description": "In a world where airlines are trying to be as efficient and economical as possible, carriers prefer to operate a fleet of new and modern aircraft, giving them the operational advantages newer jets have to offer, but also bragging rights about maintaining a young average fleet age.",
-      "url": "https://simpleflying.com/the-aircraft-set-replacing-delta-air-lines-boeing-717-fleet/",
+      "title": "Why Airbus Is Quietly Selling Its $366 Million A350-1000 For Nearly Half Off In 2026",
+      "description": "Commercial aviation will forever be affected by complex financial dynamics that remain entirely hidden from the average passenger. At the center of this world sits the Airbus A350-1000, a premier widebody aircraft designed to conquer high-capacity international routes. The public sticker price…",
+      "url": "https://simpleflying.com/airbus-selling-366-million-a350-1000-nearly-half-off-2026/",
       "source": "Simple Flying",
-      "author": "Simple Flying Staff",
-      "published_at": "2026-12-07T18:30:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/10/retirement.jpg"
+      "author": "Jacob Johnson",
+      "published_at": "2026-12-08T19:11:41Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/why-airbus-is-quietly-selling-its-366-million-a350-1000-for-nearly-half-off-in-2026.jpg"
     },
     {
-      "title": "Air Canada Slashes Flights On 16-Hour Nonstop Route: See Map Now",
-      "description": "Air Canada has made significant changes to its ultra-long-haul route from Vancouver to Bangkok. The link, timed at over 16 hours, will now be seasonal, with all flights between June and October 2027 removed.",
-      "url": "https://simpleflying.com/air-canada-slashes-flights-on-16-hour-nonstop-route/",
+      "title": "Aircraft Maintenance: Building a 'fly-away' tool kit",
+      "description": "Dealing with mechanical issues is especially challenging during winter and the holidays. Keeping a comprehensive \"fly-away\" tool kit and some key spare items on board can be the difference between getting stuck and getting home.",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/aircraft-maintenance-building-a-fly-away-tool-kit?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "source": "AOPA",
+      "author": null,
+      "published_at": "2026-12-08T19:06:46Z",
+      "image": null
+    },
+    {
+      "title": "American Airlines Starts 5 New Nonstop Routes Next Week: See Full List Now",
+      "description": "American Airlines will launch or restart five routes on December 17 and 19 , in the run-up to Christmas with all the extra demand surrounding that festive occasion. They are the subject of this article, with flights from three major hubs: Chicago O'Hare, Miami, and Phoenix.",
+      "url": "https://simpleflying.com/american-airlines-starts-5-new-nonstop-routes-next-week/",
       "source": "Simple Flying",
       "author": "James Pearson",
-      "published_at": "2026-12-07T18:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/111-enhanced_cropped.jpg"
+      "published_at": "2026-12-08T19:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/aa-787-8-enhanced_cropped.jpg"
     },
     {
-      "title": "FAA Examining 11 Rules to Streamline Commercial Space Activity",
-      "description": "The FAA is now considering 11 proposed changes to its Part 450 space launch and reentry license regulations as it seeks to enable 10,000 commercial space operations annually by 2035. The modifications are intended to streamline the licensing process for companies such as SpaceX and Blue Origin.…",
-      "url": "https://www.flyingmag.com/faa-11-rules-streamline-commercial-spaceflight/",
+      "title": "San Bernardino County Buys eVTOL Aircraft for EMS",
+      "description": "The San Bernardino County Fire Protection District (County Fire) on Tuesday became the first U.S. fire department to purchase an electric vertical takeoff and landing (eVTOL) aircraft for emergency medical response (EMS) and delivery of critical supplies. County Fire’s acquisition of a single-seat…",
+      "url": "https://www.flyingmag.com/san-bernardino-evtol-aircraft-for-ems-medical/",
       "source": "Flying Magazine",
       "author": "Jack Daleo",
-      "published_at": "2026-12-07T17:16:49Z",
+      "published_at": "2026-12-08T18:30:00Z",
       "image": null
     },
     {
-      "title": "The Slowdown Speed That Triggers The Boeing 777X's Wings' Automatic Folding After Landing",
-      "description": "The Boeing 777X is set to be the first commercial airliner to introduce folding wingtips as a way to benefit from improved aerodynamic efficiency while remaining compliant with airport wingspan regulations. Folding wingtips come with weight penalties, added complexity, higher costs, and,…",
-      "url": "https://simpleflying.com/slowdown-speed-triggers-boeing-777x-wings-fold-automatically-landing/",
-      "source": "Simple Flying",
-      "author": "Aaron Spray",
-      "published_at": "2026-12-07T17:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796418733621.png"
-    },
-    {
-      "title": "Coming Soon: This Iconic Airport Is Opening A Rooftop Wedding Venue In 2 Years",
-      "description": "A tropical glasshouse area is coming to Singapore Changi Airport (SIN) Terminal 3 in Q3 2028. It will be called 1-Conserva³. Also included will be up to 10 dining and lifestyle concepts across three levels, featuring a café garden, bars and a rooftop glasshouse. The space will also have the ability…",
-      "url": "https://simpleflying.com/singapore-changi-airport-rooftop-wedding-venue/",
-      "source": "Simple Flying",
-      "author": "Louis Hardiman",
-      "published_at": "2026-12-07T16:37:35Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/download.jpg"
-    },
-    {
-      "title": "How This New Mega Airport Will Change An Entire Continent",
-      "description": "Africa remains one of the most challenging aviation markets in the world. While the continent is the second largest in the world in both overall size and population, Africa accounts for only around 2% of commercial air traffic , per Business Insider. According to IATA, Africa's aviation market is…",
-      "url": "https://simpleflying.com/how-new-mega-airport-will-change-entire-continent/",
-      "source": "Simple Flying",
-      "author": "Nick Pisters",
-      "published_at": "2026-12-07T16:07:01Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/how-this-new-mega-airport-will-change-an-entire-continent.jpg"
-    },
-    {
-      "title": "It Happened Again: Why The Boeing 767 Is Susceptible To Fuselage Wrinkling On Hard Landings",
-      "description": "In November, the Irish Air Accident Investigation Unit (AAIU) released its final report on a 2020 incident involving a Boeing 767-300ER experiencing a hard landing and suffering visible buckling in its upper fuselage. It also raises the question of how susceptible the Boeing 767 is to such buckling…",
-      "url": "https://simpleflying.com/why-boeing-767-susceptible-fuselage-wrinkling-hard-landings/",
-      "source": "Simple Flying",
-      "author": "Aaron Spray",
-      "published_at": "2026-12-07T16:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/omni_air_international_boeing_767-200er_carrying_alaska_air_national_guardsmen_deploying_from_joint_base_elmendorf-richardson.jpg"
-    },
-    {
-      "title": "This 2026 Cirrus SF50 G3 Arrivée Vision Jet Is a Nearly New, Mission-Ready ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 2026 Cirrus SF50 G3 Arrivée Vision…",
-      "url": "https://www.flyingmag.com/this-2026-cirrus-sf50-g3-arrivee-vision-jet-is-a-nearly-new-mission-ready-aircraftforsale-top-pick/",
+      "title": "This 1979 Mooney M20K 231 Is a Speedy, Fuel-Sipping ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1979 Mooney M20K 231. Mooney’s series…",
+      "url": "https://www.flyingmag.com/this-1979-mooney-m20k-231-is-a-speedy-fuel-sipping-aircraftforsale-top-pick/",
       "source": "Flying Magazine",
       "author": "Jonathan Welsh",
-      "published_at": "2026-12-07T14:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261204_142312.jpg?w=1024"
+      "published_at": "2026-12-08T16:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261207_233117_dc05d1.jpg?w=847"
     },
     {
-      "title": "Midwest ATC Keeps U.S. Airspace Safe 24/7",
-      "description": "Whether you’re arriving at a busy airport or a small community airfield, the calm voice in the tower is there to keep traffic moving safely and efficiently. What many pilots may not realize is that the controller might not work directly for the FAA. Air traffic control (ATC) services in the United…",
-      "url": "https://www.flyingmag.com/midwest-atc-keeps-u-s-airspace-safe-24-7/",
-      "source": "Flying Magazine",
-      "author": "Grant Boyd",
-      "published_at": "2026-12-07T13:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
-    },
-    {
-      "title": "Archer Aviation Layoffs Decimate Wisk Aero",
-      "description": "Updated Monday, December 7 at 2:15 p.m. EST to reflect that Archer disputes employee estimates of workforce reductions at Wisk. Electric and autonomous aircraft developer Archer Aviation is cutting about 20 percent of its workforce following its acquisition of Wisk Aero, SkyGrid, and Insitu from…",
-      "url": "https://www.flyingmag.com/archer-aviation-layoffs-decimate-wisk-aero/",
+      "title": "Airbus Believes Hydrogen Could Power Large Single-Aisle Aircraft",
+      "description": "Airbus said Monday that it plans to build and test a hydrogen-powered motor that could one day propel large single-aisle commercial aircraft. In 2024, the manufacturer partnered with Japan’s Toshiba to co-design a two megawatt-class, superconducting hydrogen-powered motor concept. The partners…",
+      "url": "https://www.flyingmag.com/airbus-hydrogen-large-single-aisle-aircraft/",
       "source": "Flying Magazine",
       "author": "Jack Daleo",
-      "published_at": "2026-12-05T14:00:00Z",
+      "published_at": "2026-12-08T14:00:00Z",
       "image": null
     },
     {
-      "title": "Piper Cherokee Crash Near Grand Canyon Kills 3",
-      "description": "A Piper PA-28-180 Cherokee crashed Thursday near the Grand Canyon in Arizona, killing the pilot and both passengers, according to the FAA. The agency said the piston single collided with terrain for unknown reasons near Valle, Arizona, about 50 miles northwest of Flagstaff, around 6:25 p.m. MST.…",
-      "url": "https://www.flyingmag.com/piper-cherokee-plane-crash-grand-canyon-kills-3/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-04T19:13:22Z",
+      "title": "Aviation Safety Bill Allows Portable ADS-B In for GA, Prohibits ADS-B Landing Fees",
+      "description": "WASHINGTON—House and Senate leaders today announced an agreement on a final aviation safety bill that reconciles the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act and the Senate's Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act.",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/07/pr-aviation-safety-bill-allows-portable-ads-b-in-for-ga-prohibits-ads-b-landing-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "source": "AOPA",
+      "author": null,
+      "published_at": "2026-12-08T00:48:00Z",
       "image": null
     },
     {
-      "title": "This 1941 Boeing-Stearman PT-17 is a Golden Age ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1941 Boeing-Stearman PT-17. One…",
-      "url": "https://www.flyingmag.com/this-1941-boeing-stearman-pt-17-is-a-golden-age-aircraftforsale-top-pick-2/",
-      "source": "Flying Magazine",
-      "author": "Jonathan Welsh",
-      "published_at": "2026-12-04T15:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261202_223212.jpg?w=1024"
+      "title": "I built a flight training app in a weekend",
+      "description": "With artificial intelligence making it easier to develop aviation applications, what does that mean for the way we learn to fly?",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/07/i-built-a-flight-training-app-in-a-weekend?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "source": "AOPA",
+      "author": null,
+      "published_at": "2026-12-07T22:35:06Z",
+      "image": null
     },
     {
-      "title": "2 Dead After Beech Baron Crashes Into Texas Home",
-      "description": "A multiengine flight instructor and student aboard a Beechcraft 55 Baron died after the airplane crashed into the garage of a home in Texas on Wednesday. Per an FAA preliminary accident notice, the twin-engine piston aircraft crashed for unknown reasons during an instructional flight. The agency…",
-      "url": "https://www.flyingmag.com/2-dead-beechcraft-baron-crashes-into-texas-home/",
+      "title": "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon",
+      "description": "The National Transportation Safety Board has released the preliminary report on the crash of a single-engine Piper Comanche near the North Rim of the Grand Canyon in Arizona that killed three people in November. According to a family member of one of the victims, the three occupants of the aircraft…",
+      "url": "https://www.flyingmag.com/ntsb-releases-preliminary-report-on-fatal-piper-comanche-crash-near-grand-canyon/",
       "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-04T14:00:00Z",
+      "author": "Meg Godlewski",
+      "published_at": "2026-12-07T21:15:00Z",
       "image": null
     },
     {
