@@ -1,16 +1,115 @@
 {
-  "generated_at": "2026-12-09T19:25:40.164501+00:00",
+  "generated_at": "2026-12-10T14:44:38.454013+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 19,
+  "count": 21,
   "articles": [
     {
-      "title": "70,000 Square Feet: Southwest Airlines Plans The Largest Airline Lounge In The Americas",
-      "description": "Southwest Airlines , on Wednesday, announced that the Southwest Icon Lounge will be located in the Concourse C central mezzanine at Denver International Airport (DEN). The planned size is 70,000 square feet (6,500 square meters), making it the largest airline lounge in the Americas.",
-      "url": "https://simpleflying.com/70000-square-feet-southwest-airlines-plans-the-largest-airline-lounge-in-the-americas/",
+      "title": "American A321 Cleared For Takeoff 22 Seconds After Delta Jet Told To Cross Same JFK Runway",
+      "description": "This article was updated on Thursday, December 10, 2026, to include details of recent FAA runway safety rule changes. It was originally published on Wednesday, December 9, 2026.",
+      "url": "https://simpleflying.com/american-a321-cleared-takeoff-22-seconds-delta-jfk-runway/",
       "source": "Simple Flying",
-      "author": "Louis Hardiman",
-      "published_at": "2026-12-09T17:34:28Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/894-southwest-airlines-boeing-737-700-robin-guess-_-shutterstock.jpg"
+      "author": "Jake Hardiman",
+      "published_at": "2026-12-10T14:08:14Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/079-american-airlines-airbus-a321-_-wikipedia.jpg"
+    },
+    {
+      "title": "3 Hours Late: American Eagle Jet Gets Stuck In The Mud Before DFW Takeoff",
+      "description": "On Wednesday evening, an American Airlines flight operated under its regional American Eagle banner by feeder partner Envoy Air was heavily delayed after the Embraer E170 twinjet operating the service got stuck in the mud following a taxiway excursion. While this did not damage the regional…",
+      "url": "https://simpleflying.com/american-airlines-embraer-e170-stuck-in-the-mud-at-dfw/",
+      "source": "Simple Flying",
+      "author": "Jake Hardiman",
+      "published_at": "2026-12-10T14:01:30Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_eagle_e170-enhanced_cropped.jpg"
+    },
+    {
+      "title": "Why Composite Fuselages Struggle More With Aircraft Paint Adhesion & Durability Compared To Aluminum",
+      "description": "Externally, carbon-fibre-reinforced polymer aircraft may look similar to their legacy aluminum counterparts, other than a distinct relative lack of rivets. However, it appears they can be a bit of a headache for the paint workshops. At least until repairs and tweaks were carried out, one clue to…",
+      "url": "https://simpleflying.com/why-composite-fuselages-struggle-mroe-aircraft-paint-adhesion-durability-aluminum/",
+      "source": "Simple Flying",
+      "author": "Aaron Spray",
+      "published_at": "2026-12-10T14:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796715201091.jpg"
+    },
+    {
+      "title": "Ryanair Cancels 22 Routes From Major European Airport: See Full List Now",
+      "description": "Ryanair has made several changes to its network this year and is continuing to adjust its operations for 2027. The low-cost carrier has withdrawn from several markets , including Jordan, Turkey, and Serbia, and is preparing to leave Bremen Airport in Germany next year.",
+      "url": "https://simpleflying.com/ryanair-cancels-22-routes-from-major-european-airport/",
+      "source": "Simple Flying",
+      "author": "Prachi Patel",
+      "published_at": "2026-12-10T14:00:02Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2321427229-1-golden_cropped.jpg"
+    },
+    {
+      "title": "Mesa City Council Approves Revised Landing Fees for Falcon Field",
+      "description": "The Mesa City Council has approved a revision to the landing fees at Falcon Field Airport (KFFZ). The vote to change the landing fee schedule was 6-0 during the Tuesday meeting of the council. Instead of paying $20 per landing as the council decided in March of this year, the updated fee schedule…",
+      "url": "https://www.flyingmag.com/falcon-field-adopts-revised-landing-fees/",
+      "source": "Flying Magazine",
+      "author": "Meg Godlewski",
+      "published_at": "2026-12-10T14:00:00Z",
+      "image": null
+    },
+    {
+      "title": "Boeing 777X Pilots Manually Extend The Wingtips Before Takeoff But Not Fold Up After Landing",
+      "description": "One of the Boeing 777X's most famous new features is its folding wingtips.",
+      "url": "https://simpleflying.com/video/boeing-777x-pilots-manually-extend-the-wingtips-before-takeoff-but-not-fold-up-after-landing/",
+      "source": "Simple Flying",
+      "author": "Chris Loh",
+      "published_at": "2026-12-10T13:26:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/777x-wing-extend-retract.jpg"
+    },
+    {
+      "title": "Airbus Delivered Its 4,000th A320neo Family Jet In Under A Decade",
+      "description": "On January 25, 2016, the first commercial flight operated by the Airbus A320neo took off. The flight from Frankfurt to Munich, operated by Lufthansa, was a typical domestic service, but the aircraft performed exceptionally well. Lufthansa reported significant fuel savings compared to the…",
+      "url": "https://simpleflying.com/airbus-delivered-4000th-a320neo-family-jet-under-decade/",
+      "source": "Simple Flying",
+      "author": "Daniel S Osipov",
+      "published_at": "2026-12-10T12:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796715070507.jpg"
+    },
+    {
+      "title": "The World's Oldest Boeing 737-800 Has Flown Its Last Flight",
+      "description": "In this video, we'll retrace the aircraft's final flights, explore its remarkable journey from Boeing prototype to European holiday workhorse, and explain why Jet2 is replacing its older 737s with Airbus A321neos.",
+      "url": "https://simpleflying.com/video/the-world-s-oldest-boeing-737-800-has-flown-its-last-flight/",
+      "source": "Simple Flying",
+      "author": "SF Staff",
+      "published_at": "2026-12-10T12:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/95_lh_worlds-oldest-boeing-737-800-final-week-tracked_h_site-copy.jpg"
+    },
+    {
+      "title": "The Widebody Quietly Replacing The Boeing 767 On Cargo Routes Is Not What You Think",
+      "description": "For decades, the 767 has been one of the defining aircraft of the global air cargo industry. It has become the backbone of fleets operated by dedicated cargo carriers, freight specialists, and airlines that found new life for aging passenger aircraft through passenger-to-freighter conversions.",
+      "url": "https://simpleflying.com/widebody-replacing-boeing-767-cargo-routes/",
+      "source": "Simple Flying",
+      "author": "Steven Walker",
+      "published_at": "2026-12-10T10:15:17Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/boeing-767-1.jpg"
+    },
+    {
+      "title": "Orchestrating art and aviation",
+      "description": "The Flying Musicians Association, a nonprofit organization for pilot-musicians, has “opened the floor” for its 2027 scholarship nominations.",
+      "url": "https://aopa.org/news-and-media/all-news/2026/december/09/orchestrating-art-and-aviation?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "source": "AOPA",
+      "author": null,
+      "published_at": "2026-12-09T23:03:07Z",
+      "image": null
+    },
+    {
+      "title": "Airbus Jet Engines Could Inadvertently Shut Down, NZ Investigators Find",
+      "description": "New Zealand aviation accident investigators said Wednesday that more than 13,500 Airbus jets are equipped with switches that they found could inadvertently shut down the engines without warning. The country’s Transport Accident Investigation Commission (TAIC) called on the European Union Aviation…",
+      "url": "https://www.flyingmag.com/airbus-engine-fire-switch-flaw-13500-aircraft/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-09T21:00:00Z",
+      "image": null
+    },
+    {
+      "title": "Atop Aviation With Citi Wealth",
+      "description": "The CFO behind FLYING and AvBuyer sits down with Mike Francis, Citi Wealth global head of private aircraft finance, for a view from the top of the aviation world. It has been a few years since Francis, now global head of private aircraft finance for Citi Wealth , and I were teamed up at another…",
+      "url": "https://www.flyingmag.com/atop-aviation-with-citi-wealth/",
+      "source": "Flying Magazine",
+      "author": "Tripp Thurston",
+      "published_at": "2026-12-09T20:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.22.03-PM.png?w=1024"
     },
     {
       "title": "This 1965 Piper PA-32-260 Cherokee Six Is a No-Nonsense, Heavy-Hauling ‘AircraftForSale’ Top Pick",
@@ -22,33 +121,6 @@
       "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261208_161858.jpg?w=1024"
     },
     {
-      "title": "31,629 Departures: How America's 20 Busiest Airports Handled The Day Before Thanksgiving",
-      "description": "On November 25, the day before Thanksgiving, a total of 31,629 flights departed from airports across the US, 7.9% more than the 29,312 departures recorded on a regular Wednesday. Interestingly, while Chicago O'Hare International Airport (ORD) was the busiest airport in terms of departures, handling…",
-      "url": "https://simpleflying.com/busiest-us-airports-day-before-thanksgiving/",
-      "source": "Simple Flying",
-      "author": "Nick Pisters",
-      "published_at": "2026-12-09T17:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796416507218.png"
-    },
-    {
-      "title": "Air Canada Adds 1st-Ever Boeing 787-10 Routes: See Full List Now",
-      "description": "Air Canada has many aircraft on order, including the Boeing 787-10 . An order for the largest so-called Dreamliner was placed in 2023. Now, 14 airframes are on firm order , with options for another 12. The first example was due to arrive in 2025, which was delayed to 2026, and again to early 2027.",
-      "url": "https://simpleflying.com/air-canada-adds-1st-ever-boeing-787-10-routes/",
-      "source": "Simple Flying",
-      "author": "James Pearson",
-      "published_at": "2026-12-09T15:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-canada-787-10-on-the-ground-mock-up1.jpeg"
-    },
-    {
-      "title": "8 European Airports Ranked By Airline Charges Per Passenger",
-      "description": "Data from GP Aviation Intelligence reveals the hefty charges that airlines have to pay per passenger at some of Europe's biggest airports, which in turn translate into the passenger's ticket price. The aviation analytics site collected arrival and departure charges for eight airports, based on an…",
-      "url": "https://simpleflying.com/8-european-airports-airline-charged-passenger-budapest-biggest-turnaround-top-list/",
-      "source": "Simple Flying",
-      "author": "Louis Hardiman",
-      "published_at": "2026-12-09T15:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796067603481.png"
-    },
-    {
       "title": "Pilot Union Opposes Embraer’s Auto Takeoff System",
       "description": "The world’s largest airline pilots union opposes FAA certification of an automated takeoff system that Brazilian manufacturer Embraer designed for the E195-E2, the largest member of its E2 regional twinjet family. The FAA in October proposed special conditions for the Embraer Auto Takeoff System…",
       "url": "https://www.flyingmag.com/alpa-opposes-embraer-automated-takeoff-system/",
@@ -58,24 +130,6 @@
       "image": null
     },
     {
-      "title": "Emirates Unveils Rare A380 Flight To World's 111th-Busiest Airport: See Map Now",
-      "description": "Emirates is by far the world's largest Airbus A380 operator, with a fleet of 117 double-deckers, according to ch-aviation . The UAE flag carrier regularly deploys the aircraft on some of its busiest routes, including services to London Heathrow, Paris Charles de Gaulle, Bangkok, Manchester, Sydney,…",
-      "url": "https://simpleflying.com/emirates-unveils-rare-a380-flight-to-worlds-111th-busiest-airport/",
-      "source": "Simple Flying",
-      "author": "Prachi Patel",
-      "published_at": "2026-12-09T14:31:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/786-emirates-airbus-a380-kamilpetran-_-shutterstock-1.jpg"
-    },
-    {
-      "title": "15,000 JAL Flyers Hit As Software Glitch Triggers Chaos At Japanese Airports",
-      "description": "Japanese air travelers faced a day of disruption this Wednesday as a software outage led to widespread delays and cancelations at airports around the country. The issues primarily stemmed from glitches in Amadeus software, which is used by airlines and airports to run boarding and baggage systems.…",
-      "url": "https://simpleflying.com/japan-flight-disruption-cancelations-amadeus-software-issue/",
-      "source": "Simple Flying",
-      "author": "Jake Hardiman",
-      "published_at": "2026-12-09T14:28:05Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/406-japan-airlines-boeing-777-300-fasttailwind-_-shutterstock.jpg"
-    },
-    {
       "title": "Will the FAA Penalize Pilots Caught in Ground Stop Without Flight Following?",
       "description": "Question: I am a student pilot, and I happened to be in the air the afternoon of November 13 when the FAA enacted a ground stop. I took off from a nontowered airport and was on a cross-country flight. I didn’t have flight following because ATC was too busy. I didn’t learn about the ground stop…",
       "url": "https://www.flyingmag.com/will-the-faa-penalize-pilots-caught-in-ground-stop-without-flight-following/",
@@ -83,24 +137,6 @@
       "author": "Meg Godlewski",
       "published_at": "2026-12-09T14:00:00Z",
       "image": null
-    },
-    {
-      "title": "Retiring A350s Already!? Malaysia Airlines Chooses Dreamliners For Next Widebodies",
-      "description": "Malaysia Airlines has put pen to paper with US planemaker Boeing on a deal for up to 16 787-10 Dreamliner aircraft.",
-      "url": "https://simpleflying.com/video/retiring-a350s-already-malaysia-airlines-chooses-dreamliners-for-next-widebodies/",
-      "source": "Simple Flying",
-      "author": "Chris Loh",
-      "published_at": "2026-12-09T13:29:20Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/787-malaysia.jpg"
-    },
-    {
-      "title": "Tight Fit? Frontier Airlines Flies Its Airbus A320neos With 186 Seats & No Recline",
-      "description": "With 186 economy seats, none of which recline, Frontier Airlines' Airbus A320neos feature one of the most stripped-back cabin configurations in the United States. No seatback entertainment screens, no Wi-Fi, and no in-seat power outlets have traditionally characterized the onboard experience,…",
-      "url": "https://simpleflying.com/frontier-airlines-flies-airbus-a320neos-186-seats-no-recline/",
-      "source": "Simple Flying",
-      "author": "Viviana Tarnowska",
-      "published_at": "2026-12-09T13:24:59Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796249082687.png"
     },
     {
       "title": "Pilots Must Embrace the Mandatory Moments",
@@ -114,43 +150,25 @@
     {
       "title": "Safety bill mandates ADS-B In, bars ADS-B-based airport fees",
       "description": "House and Senate leaders on December 7 announced an agreement on a final aviation safety bill that reconciles the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act and the Senate's Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act.",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/safety-bill-mandates-ads-b-in-bars-ads-b-based-airport-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://aopa.org/news-and-media/all-news/2026/december/08/safety-bill-mandates-ads-b-in-bars-ads-b-based-airport-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-09T00:42:25Z",
       "image": null
     },
     {
-      "title": "Jeppesen ForeFlight Adds Optimized Crew Tracking Solution",
-      "description": "Jeppesen ForeFlight on Tuesday introduced an add-on for its Jeppesen Crew Tracking solution that is designed to make airline operations control centers (OCC) more resilient to crew disruptions using automation. The new Jeppesen Crew Tracking Optimizer will let OCCs compare operational tradeoffs and…",
-      "url": "https://www.flyingmag.com/jeppesen-foreflight-optimized-crew-tracking/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-08T20:30:00Z",
-      "image": null
-    },
-    {
       "title": "Aircraft Maintenance: Building a 'fly-away' tool kit",
       "description": "Dealing with mechanical issues is especially challenging during winter and the holidays. Keeping a comprehensive \"fly-away\" tool kit and some key spare items on board can be the difference between getting stuck and getting home.",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/aircraft-maintenance-building-a-fly-away-tool-kit?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://aopa.org/news-and-media/all-news/2026/december/08/aircraft-maintenance-building-a-fly-away-tool-kit?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-08T19:06:46Z",
       "image": null
     },
     {
-      "title": "San Bernardino County Buys eVTOL Aircraft for EMS",
-      "description": "The San Bernardino County Fire Protection District (County Fire) on Tuesday became the first U.S. fire department to purchase an electric vertical takeoff and landing (eVTOL) aircraft for emergency medical response (EMS) and delivery of critical supplies. County Fire’s acquisition of a single-seat…",
-      "url": "https://www.flyingmag.com/san-bernardino-evtol-aircraft-for-ems-medical/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-08T18:30:00Z",
-      "image": null
-    },
-    {
       "title": "Aviation Safety Bill Allows Portable ADS-B In for GA, Prohibits ADS-B Landing Fees",
       "description": "WASHINGTON—House and Senate leaders today announced an agreement on a final aviation safety bill that reconciles the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act and the Senate's Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act.",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/07/pr-aviation-safety-bill-allows-portable-ads-b-in-for-ga-prohibits-ads-b-landing-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://aopa.org/news-and-media/all-news/2026/december/07/pr-aviation-safety-bill-allows-portable-ads-b-in-for-ga-prohibits-ads-b-landing-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-08T00:48:00Z",
@@ -159,7 +177,7 @@
     {
       "title": "I built a flight training app in a weekend",
       "description": "With artificial intelligence making it easier to develop aviation applications, what does that mean for the way we learn to fly?",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/07/i-built-a-flight-training-app-in-a-weekend?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://aopa.org/news-and-media/all-news/2026/december/07/i-built-a-flight-training-app-in-a-weekend?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-07T22:35:06Z",
@@ -168,7 +186,7 @@
     {
       "title": "AOPA asks for delay on Falcon Field landing fees vote",
       "description": "AOPA is asking the Mesa City Council to delay a vote scheduled for December 8 to implement a revised landing fee structure at Falcon Field in Arizona.",
-      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/03/aopa-asks-for-delay-on-falcon-field-landing-fees-vote?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://aopa.org/news-and-media/all-news/2026/december/03/aopa-asks-for-delay-on-falcon-field-landing-fees-vote?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-04T02:30:33Z",
