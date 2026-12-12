@@ -1,156 +1,192 @@
 {
-  "generated_at": "2026-12-10T14:44:38.454013+00:00",
+  "generated_at": "2026-12-12T03:17:20.458811+00:00",
   "query": "RSS: Aviation Week, Simple Flying, FlightGlobal, The Aviation Herald, AOPA, Flying Magazine",
-  "count": 21,
+  "count": 24,
   "articles": [
     {
-      "title": "American A321 Cleared For Takeoff 22 Seconds After Delta Jet Told To Cross Same JFK Runway",
-      "description": "This article was updated on Thursday, December 10, 2026, to include details of recent FAA runway safety rule changes. It was originally published on Wednesday, December 9, 2026.",
-      "url": "https://simpleflying.com/american-a321-cleared-takeoff-22-seconds-delta-jfk-runway/",
+      "title": "The Top 5 Can't-Miss Aviation Museums Across The USA",
+      "description": "A visit to one of the numerous aviation museums across the country could be short for some. However, anyone who considers themselves an aviation enthusiast has likely spent hours during their visit, learning about the US’s rich history. From the beginning of aviation in 1903 with the Wright Flyer,…",
+      "url": "https://simpleflying.com/top-cant-miss-aviation-museums-across-the-usa/",
       "source": "Simple Flying",
-      "author": "Jake Hardiman",
-      "published_at": "2026-12-10T14:08:14Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/079-american-airlines-airbus-a321-_-wikipedia.jpg"
+      "author": "Channing Reid",
+      "published_at": "2026-12-12T02:45:17Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2024/02/a-delta-air-lines-boeing-747-400-parked-on-display.jpg"
     },
     {
-      "title": "3 Hours Late: American Eagle Jet Gets Stuck In The Mud Before DFW Takeoff",
-      "description": "On Wednesday evening, an American Airlines flight operated under its regional American Eagle banner by feeder partner Envoy Air was heavily delayed after the Embraer E170 twinjet operating the service got stuck in the mud following a taxiway excursion. While this did not damage the regional…",
-      "url": "https://simpleflying.com/american-airlines-embraer-e170-stuck-in-the-mud-at-dfw/",
+      "title": "Why American Airlines Actually Couldn’t Revert Back To A Bare Metal On Its Latest Retro Livery",
+      "description": "American Airlines painted its centennial Boeing 777-300ER in glossy gray rather than polished bare metal when the retro jet debuted in November 2025. The Flagship livery recreates the airline's 1936 Douglas DC-3 design with an orange fuselage lightning bolt and a heritage tail eagle, but skips the…",
+      "url": "https://simpleflying.com/why-american-airlines-couldnt-revert-back-bare-metal-latest-retro-livery/",
       "source": "Simple Flying",
-      "author": "Jake Hardiman",
-      "published_at": "2026-12-10T14:01:30Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_eagle_e170-enhanced_cropped.jpg"
+      "author": "Luke Diaz",
+      "published_at": "2026-12-12T02:01:17Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796249979605.png"
     },
     {
-      "title": "Why Composite Fuselages Struggle More With Aircraft Paint Adhesion & Durability Compared To Aluminum",
-      "description": "Externally, carbon-fibre-reinforced polymer aircraft may look similar to their legacy aluminum counterparts, other than a distinct relative lack of rivets. However, it appears they can be a bit of a headache for the paint workshops. At least until repairs and tweaks were carried out, one clue to…",
-      "url": "https://simpleflying.com/why-composite-fuselages-struggle-mroe-aircraft-paint-adhesion-durability-aluminum/",
+      "title": "The 1 Question Flight Attendants Hate When Passengers Ask, But Have To Give An Answer",
+      "description": "Passengers can ask flight attendants pretty much anything, and they will try to help. Sometimes we also hear the funniest things that passengers ask during a flight; we can only blame the altitude. Every flight attendant has been asked how to open the window or where exactly we are flying over at…",
+      "url": "https://simpleflying.com/1-question-flight-attendants-hate-passengers-ask-answer/",
       "source": "Simple Flying",
-      "author": "Aaron Spray",
-      "published_at": "2026-12-10T14:00:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796715201091.jpg"
+      "author": "Patricia Green",
+      "published_at": "2026-12-12T01:00:17Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796248961291.png"
     },
     {
-      "title": "Ryanair Cancels 22 Routes From Major European Airport: See Full List Now",
-      "description": "Ryanair has made several changes to its network this year and is continuing to adjust its operations for 2027. The low-cost carrier has withdrawn from several markets , including Jordan, Turkey, and Serbia, and is preparing to leave Bremen Airport in Germany next year.",
-      "url": "https://simpleflying.com/ryanair-cancels-22-routes-from-major-european-airport/",
+      "title": "How Many Pilots Age Out Of Cockpits In The US Every Year?",
+      "description": "The Federal Aviation Administration (FAA) estimates that approximately 4,300 pilots in the US hit mandatory retirement each year, Aeronautics Magazine reports. The mandatory retirement age in US aviation is reached at 65 years old. Under the FAA's Part 121 rules, reaching this age means that a…",
+      "url": "https://simpleflying.com/how-many-pilots-age-out-cockpits-us-year/",
       "source": "Simple Flying",
-      "author": "Prachi Patel",
-      "published_at": "2026-12-10T14:00:02Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2321427229-1-golden_cropped.jpg"
+      "author": "Louis Hardiman",
+      "published_at": "2026-12-12T00:01:17Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796248581047.png"
     },
     {
-      "title": "Mesa City Council Approves Revised Landing Fees for Falcon Field",
-      "description": "The Mesa City Council has approved a revision to the landing fees at Falcon Field Airport (KFFZ). The vote to change the landing fee schedule was 6-0 during the Tuesday meeting of the council. Instead of paying $20 per landing as the council decided in March of this year, the updated fee schedule…",
-      "url": "https://www.flyingmag.com/falcon-field-adopts-revised-landing-fees/",
+      "title": "No Security Checks & No Baggage Carousel: My Air New Zealand Flight On A 21-Year-Old Turboprop",
+      "description": "Having connected from my earlier domestic flight from Christchurch (CHC), this time I was headed for the Bay of Islands (KKE), an airport located on the outskirts of Kerikeri, in the Northland region. This flight was to be served by the airline's De Havilland Canada Dash 8 Q300 . For this leg, my…",
+      "url": "https://simpleflying.com/air-new-zealand-flight-review-akl-kke-5266/",
+      "source": "Simple Flying",
+      "author": "Aaron Bailey",
+      "published_at": "2026-12-11T23:00:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-new-zealand-q300-at-auckland-airport.jpeg"
+    },
+    {
+      "title": "42 Inches Of Pitch: Inside This Transpacific Airline's Breathtaking Premium Economy Cabin",
+      "description": "Premium economy has evolved into one of the most competitive battlegrounds in long-haul travel, with airlines using the cabin to showcase comfort, innovation, and value. EVA Air has long stood out in this space, often credited with helping define what premium economy could be.",
+      "url": "https://simpleflying.com/transpacific-airline-inside-breathtaking-premium-economy-cabin-guide/",
+      "source": "Simple Flying",
+      "author": "Steven Walker",
+      "published_at": "2026-12-11T22:31:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/h48xthmw-1-4.jpeg"
+    },
+    {
+      "title": "What Are The Benefits Of Flying Singapore Airlines Business Class?",
+      "description": "Singapore Airlines' Business Class has long been regarded as one of the most polished premium products in the world of global aviation. While many carriers are capable of offering lie-flat seating, refined meals, and premium lounges, Singapore Airlines layers these elements with a consistency,…",
+      "url": "https://simpleflying.com/benefits-of-singapore-airlines-business-class/",
+      "source": "Simple Flying",
+      "author": "Simple Flying Staff",
+      "published_at": "2026-12-11T22:31:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/singaporeairlines.jpg"
+    },
+    {
+      "title": "US Senate Votes To End FAA’s Supersonic Flight Ban Imposed 53 Years Ago",
+      "description": "The United States has moved a significant step closer to allowing commercial supersonic flight over land after the Senate unanimously passed the Supersonic Aviation Modernization Act on Thursday. The bipartisan legislation would require the Federal Aviation Administration (FAA) to establish…",
+      "url": "https://simpleflying.com/us-senate-votes-end-faa-supersonic-ban-imposed-53-years-ago/",
+      "source": "Simple Flying",
+      "author": "Paul Hartley",
+      "published_at": "2026-12-11T21:35:13Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united_overture_1920x1080.jpg"
+    },
+    {
+      "title": "Episode 313: United Airlines Flight Diverts 3 Times, flydubai's Latest Order & More",
+      "description": "Simple Flying’s latest podcast is live and ready for you to enjoy! Hosted this week by Managing Editor Tom Boon and Senior Editor Channing Reid , the 313th episode is now available to listen to.",
+      "url": "https://simpleflying.com/podcast-313/",
+      "source": "Simple Flying",
+      "author": "Simple Flying Staff",
+      "published_at": "2026-12-11T21:28:18Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/sf-podcast-cover.jpg"
+    },
+    {
+      "title": "Why Airbus' A320neo Successor May Need Folding Wingtips Just To Fit A Standard 118-Foot Gate",
+      "description": "This year, the Airbus A320 family surpassed the Boeing 737 to become the best-selling commercial jetliner in history, acting as the true workhorse of global air travel. Now the European aerospace giant plans a clean-sheet replacement for the A320neo to go into service in the late 2030s that will…",
+      "url": "https://simpleflying.com/why-airbus-a320neo-successor-folding-wingtips-fit-standard-118-foot-gate/",
+      "source": "Simple Flying",
+      "author": "Luke Diaz",
+      "published_at": "2026-12-11T21:00:19Z",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796420694231.png"
+    },
+    {
+      "title": "Autonomous Helicopter, Drones Simulate Firefighting in Texas",
+      "description": "This week at Texas A&M University’s campus in Bryan, Texas, an autonomous Black Hawk helicopter worked with crewed airplanes and ground vehicles to locate and douse a simulated wildfire. The demonstration marked the initial phase of the university’s nearly $60 million System Autonomy for Fire and…",
+      "url": "https://www.flyingmag.com/autonomous-helicopter-drones-firefighting-texas/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-11T19:00:00Z",
+      "image": "https://www.youtube.com/embed/wSIJViW-5Qk"
+    },
+    {
+      "title": "This 2022 Sorrell Hiperbipe SNS-7 Is an Aerobatic-Yet-Practical ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 2022 Sorrell Hiperbipe SNS-7. The…",
+      "url": "https://www.flyingmag.com/this-2022-sorrell-hiperbipe-sns-7-is-an-aerobatic-yet-practical-aircraftforsale-top-pick/",
+      "source": "Flying Magazine",
+      "author": "Jonathan Welsh",
+      "published_at": "2026-12-11T18:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261211_090741.jpg?w=1024"
+    },
+    {
+      "title": "NTSB Calls for Stronger Helicopter Bird-Strike Standards Following Fatal Hudson River Crash",
+      "description": "The investigation into the disintegration of a sightseeing helicopter over the Hudson River last year has prompted the National Transportation Safety Board to recommend strengthening of helicopter bird-strike certification standards. The pilot and a family of five, including three children, were…",
+      "url": "https://www.flyingmag.com/ntsb-calls-for-stronger-helicopter-bird-strike-standards-following-fatal-hudson-river-crash/",
       "source": "Flying Magazine",
       "author": "Meg Godlewski",
-      "published_at": "2026-12-10T14:00:00Z",
+      "published_at": "2026-12-11T15:00:00Z",
       "image": null
     },
     {
-      "title": "Boeing 777X Pilots Manually Extend The Wingtips Before Takeoff But Not Fold Up After Landing",
-      "description": "One of the Boeing 777X's most famous new features is its folding wingtips.",
-      "url": "https://simpleflying.com/video/boeing-777x-pilots-manually-extend-the-wingtips-before-takeoff-but-not-fold-up-after-landing/",
-      "source": "Simple Flying",
-      "author": "Chris Loh",
-      "published_at": "2026-12-10T13:26:18Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/777x-wing-extend-retract.jpg"
+      "title": "Senate Advances Novel Aircraft Certification Bill",
+      "description": "The U.S. Senate this week unanimously advanced a bill intended to support the certification of advanced air mobility (AAM) aircraft, such as electric vertical takeoff and landing (eVTOL) air taxis. The Aviation Innovation and Global Competitiveness Act, introduced in February by Senator Peter Welch…",
+      "url": "https://www.flyingmag.com/senate-advances-aam-aircraft-certification-bill/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-11T14:00:00Z",
+      "image": null
     },
     {
-      "title": "Airbus Delivered Its 4,000th A320neo Family Jet In Under A Decade",
-      "description": "On January 25, 2016, the first commercial flight operated by the Airbus A320neo took off. The flight from Frankfurt to Munich, operated by Lufthansa, was a typical domestic service, but the aircraft performed exceptionally well. Lufthansa reported significant fuel savings compared to the…",
-      "url": "https://simpleflying.com/airbus-delivered-4000th-a320neo-family-jet-under-decade/",
-      "source": "Simple Flying",
-      "author": "Daniel S Osipov",
-      "published_at": "2026-12-10T12:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796715070507.jpg"
+      "title": "How Pilots Can Bridge the Analog Gap",
+      "description": "The lapsed pilot looked uneasy as he watched a private pilot use an iPad to comply with cFAR 91.103 preflight action: “Each pilot in command shall, before beginning a flight, become familiar with all available information concerning that flight.” The pilot was intimidated, afraid that he would get…",
+      "url": "https://www.flyingmag.com/how-pilots-can-bridge-the-analog-gap/",
+      "source": "Flying Magazine",
+      "author": "Meg Godlewski",
+      "published_at": "2026-12-11T13:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
     },
     {
-      "title": "The World's Oldest Boeing 737-800 Has Flown Its Last Flight",
-      "description": "In this video, we'll retrace the aircraft's final flights, explore its remarkable journey from Boeing prototype to European holiday workhorse, and explain why Jet2 is replacing its older 737s with Airbus A321neos.",
-      "url": "https://simpleflying.com/video/the-world-s-oldest-boeing-737-800-has-flown-its-last-flight/",
-      "source": "Simple Flying",
-      "author": "SF Staff",
-      "published_at": "2026-12-10T12:00:19Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/95_lh_worlds-oldest-boeing-737-800-final-week-tracked_h_site-copy.jpg"
+      "title": "Congress passes aviation mental health, medication bills",
+      "description": "The House of Representatives passed the John A. Hauser Mental Health in Aviation Act and the Aviation Medication Transparency Act on December 9. Both bills previously passed the Senate unanimously in September and will now head to the president's desk to be signed into law.",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/10/congress-passes-aviation-mental-health-medication-bills?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "source": "AOPA",
+      "author": null,
+      "published_at": "2026-12-10T23:54:09Z",
+      "image": null
     },
     {
-      "title": "The Widebody Quietly Replacing The Boeing 767 On Cargo Routes Is Not What You Think",
-      "description": "For decades, the 767 has been one of the defining aircraft of the global air cargo industry. It has become the backbone of fleets operated by dedicated cargo carriers, freight specialists, and airlines that found new life for aging passenger aircraft through passenger-to-freighter conversions.",
-      "url": "https://simpleflying.com/widebody-replacing-boeing-767-cargo-routes/",
-      "source": "Simple Flying",
-      "author": "Steven Walker",
-      "published_at": "2026-12-10T10:15:17Z",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/boeing-767-1.jpg"
+      "title": "GAMA Data Shows Turbine Airplane Growth Outpaces Piston",
+      "description": "The General Aviation Manufacturers Association (GAMA) on Wednesday shared its latest figures on general aviation aircraft shipments and billings in 2026, reflecting increased shipments across most sectors and higher aircraft billings compared to 2025. GA manufacturers shipped 2,204 airplanes…",
+      "url": "https://www.flyingmag.com/gama-data-turbine-airplanes-outpace-piston/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-10T20:00:00Z",
+      "image": null
+    },
+    {
+      "title": "Long-Sought Pilot Mental Health Bills Set to Become Law",
+      "description": "Pilots and air traffic controllers (ATCs) are set to receive long-awaited clarity and protections when seeking mental health care. The John A. Hauser Mental Health in Aviation Act (MHAA) and Aviation Medication Transparency Act (AMTA), both of which unanimously passed the Senate in September, were…",
+      "url": "https://www.flyingmag.com/2-pilot-mental-health-bills-set-to-become-law/",
+      "source": "Flying Magazine",
+      "author": "Jack Daleo",
+      "published_at": "2026-12-10T19:00:00Z",
+      "image": null
+    },
+    {
+      "title": "This 1956 Cessna 172A Skyhawk Is a Tailwheel-Converted ‘AircraftForSale’ Top Pick",
+      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1956 Cessna 172A Skyhawk. When Cessna…",
+      "url": "https://www.flyingmag.com/this-1956-cessna-172a-skyhawk-is-a-tailwheel-converted-aircraftforsale-top-pick/",
+      "source": "Flying Magazine",
+      "author": "Jonathan Welsh",
+      "published_at": "2026-12-10T18:00:00Z",
+      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261210_095022.jpg?w=1024"
     },
     {
       "title": "Orchestrating art and aviation",
       "description": "The Flying Musicians Association, a nonprofit organization for pilot-musicians, has “opened the floor” for its 2027 scholarship nominations.",
-      "url": "https://aopa.org/news-and-media/all-news/2026/december/09/orchestrating-art-and-aviation?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/09/orchestrating-art-and-aviation?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-09T23:03:07Z",
       "image": null
     },
     {
-      "title": "Airbus Jet Engines Could Inadvertently Shut Down, NZ Investigators Find",
-      "description": "New Zealand aviation accident investigators said Wednesday that more than 13,500 Airbus jets are equipped with switches that they found could inadvertently shut down the engines without warning. The country’s Transport Accident Investigation Commission (TAIC) called on the European Union Aviation…",
-      "url": "https://www.flyingmag.com/airbus-engine-fire-switch-flaw-13500-aircraft/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-09T21:00:00Z",
-      "image": null
-    },
-    {
-      "title": "Atop Aviation With Citi Wealth",
-      "description": "The CFO behind FLYING and AvBuyer sits down with Mike Francis, Citi Wealth global head of private aircraft finance, for a view from the top of the aviation world. It has been a few years since Francis, now global head of private aircraft finance for Citi Wealth , and I were teamed up at another…",
-      "url": "https://www.flyingmag.com/atop-aviation-with-citi-wealth/",
-      "source": "Flying Magazine",
-      "author": "Tripp Thurston",
-      "published_at": "2026-12-09T20:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.22.03-PM.png?w=1024"
-    },
-    {
-      "title": "This 1965 Piper PA-32-260 Cherokee Six Is a No-Nonsense, Heavy-Hauling ‘AircraftForSale’ Top Pick",
-      "description": "Each day, the team at Aircraft For Sale picks an airplane that catches our attention because it is unique, represents a good deal, or has other interesting qualities. You can read Aircraft For Sale: Today’s Top Pick at FLYINGMag.com daily. Today’s Top Pick is a 1965 Piper PA-32-260 Cherokee Six.…",
-      "url": "https://www.flyingmag.com/this-1965-piper-pa-32-260-cherokee-six-is-a-no-nonsense-heavy-hauling-aircraftforsale-top-pick/",
-      "source": "Flying Magazine",
-      "author": "Jonathan Welsh",
-      "published_at": "2026-12-09T17:30:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2026/12/20261208_161858.jpg?w=1024"
-    },
-    {
-      "title": "Pilot Union Opposes Embraer’s Auto Takeoff System",
-      "description": "The world’s largest airline pilots union opposes FAA certification of an automated takeoff system that Brazilian manufacturer Embraer designed for the E195-E2, the largest member of its E2 regional twinjet family. The FAA in October proposed special conditions for the Embraer Auto Takeoff System…",
-      "url": "https://www.flyingmag.com/alpa-opposes-embraer-automated-takeoff-system/",
-      "source": "Flying Magazine",
-      "author": "Jack Daleo",
-      "published_at": "2026-12-09T15:00:00Z",
-      "image": null
-    },
-    {
-      "title": "Will the FAA Penalize Pilots Caught in Ground Stop Without Flight Following?",
-      "description": "Question: I am a student pilot, and I happened to be in the air the afternoon of November 13 when the FAA enacted a ground stop. I took off from a nontowered airport and was on a cross-country flight. I didn’t have flight following because ATC was too busy. I didn’t learn about the ground stop…",
-      "url": "https://www.flyingmag.com/will-the-faa-penalize-pilots-caught-in-ground-stop-without-flight-following/",
-      "source": "Flying Magazine",
-      "author": "Meg Godlewski",
-      "published_at": "2026-12-09T14:00:00Z",
-      "image": null
-    },
-    {
-      "title": "Pilots Must Embrace the Mandatory Moments",
-      "description": "A.G. Lamplugh , a pioneering British pilot who became a top insurance underwriter, famously said in the 1930s, “Aviation in itself is not inherently dangerous. But to an even greater degree than the sea, it is terribly unforgiving of any carelessness, incapacity, or neglect.” I’m going to talk…",
-      "url": "https://www.flyingmag.com/pilots-must-embrace-the-mandatory-moments/",
-      "source": "Flying Magazine",
-      "author": "Martha Lunken",
-      "published_at": "2026-12-09T13:00:00Z",
-      "image": "https://www.flyingmag.com/wp-content/uploads/2023/05/FLY0924.jpg?w=222"
-    },
-    {
       "title": "Safety bill mandates ADS-B In, bars ADS-B-based airport fees",
       "description": "House and Senate leaders on December 7 announced an agreement on a final aviation safety bill that reconciles the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act and the Senate's Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act.",
-      "url": "https://aopa.org/news-and-media/all-news/2026/december/08/safety-bill-mandates-ads-b-in-bars-ads-b-based-airport-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/safety-bill-mandates-ads-b-in-bars-ads-b-based-airport-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-09T00:42:25Z",
@@ -159,7 +195,7 @@
     {
       "title": "Aircraft Maintenance: Building a 'fly-away' tool kit",
       "description": "Dealing with mechanical issues is especially challenging during winter and the holidays. Keeping a comprehensive \"fly-away\" tool kit and some key spare items on board can be the difference between getting stuck and getting home.",
-      "url": "https://aopa.org/news-and-media/all-news/2026/december/08/aircraft-maintenance-building-a-fly-away-tool-kit?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/aircraft-maintenance-building-a-fly-away-tool-kit?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-08T19:06:46Z",
@@ -168,7 +204,7 @@
     {
       "title": "Aviation Safety Bill Allows Portable ADS-B In for GA, Prohibits ADS-B Landing Fees",
       "description": "WASHINGTON—House and Senate leaders today announced an agreement on a final aviation safety bill that reconciles the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act and the Senate's Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act.",
-      "url": "https://aopa.org/news-and-media/all-news/2026/december/07/pr-aviation-safety-bill-allows-portable-ads-b-in-for-ga-prohibits-ads-b-landing-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/07/pr-aviation-safety-bill-allows-portable-ads-b-in-for-ga-prohibits-ads-b-landing-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-08T00:48:00Z",
@@ -177,19 +213,10 @@
     {
       "title": "I built a flight training app in a weekend",
       "description": "With artificial intelligence making it easier to develop aviation applications, what does that mean for the way we learn to fly?",
-      "url": "https://aopa.org/news-and-media/all-news/2026/december/07/i-built-a-flight-training-app-in-a-weekend?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+      "url": "https://www.aopa.org/news-and-media/all-news/2026/december/07/i-built-a-flight-training-app-in-a-weekend?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
       "source": "AOPA",
       "author": null,
       "published_at": "2026-12-07T22:35:06Z",
-      "image": null
-    },
-    {
-      "title": "AOPA asks for delay on Falcon Field landing fees vote",
-      "description": "AOPA is asking the Mesa City Council to delay a vote scheduled for December 8 to implement a revised landing fee structure at Falcon Field in Arizona.",
-      "url": "https://aopa.org/news-and-media/all-news/2026/december/03/aopa-asks-for-delay-on-falcon-field-landing-fees-vote?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-      "source": "AOPA",
-      "author": null,
-      "published_at": "2026-12-04T02:30:33Z",
       "image": null
     }
   ]
