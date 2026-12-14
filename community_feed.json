@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:17:39.123343+00:00",
+  "generated_at": "2026-12-14T14:18:10.534275+00:00",
   "count": 8,
   "sources": [
     "Hacker News",
@@ -17,8 +17,8 @@
     {
       "title": "Do traditional aircraft automatically shut off motors on engine warnings?",
       "url": "https://aviation.stackexchange.com/questions/117746/do-traditional-aircraft-automatically-shut-off-motors-on-engine-warnings",
-      "points": 1,
-      "num_comments": 2,
+      "points": 10,
+      "num_comments": 3,
       "source": "Aviation Stack Exchange",
       "created_utc": 1796997510
     },
@@ -31,12 +31,12 @@
       "created_utc": 1499747785
     },
     {
-      "title": "Aircraft Performance Factorisation Syntax from AFM",
-      "url": "https://aviation.stackexchange.com/questions/117742/aircraft-performance-factorisation-syntax-from-afm",
-      "points": 0,
-      "num_comments": 1,
+      "title": "What effect does pointing turboshaft exhausts vertically towards the main rotor blades have?",
+      "url": "https://aviation.stackexchange.com/questions/117751/what-effect-does-pointing-turboshaft-exhausts-vertically-towards-the-main-rotor",
+      "points": 2,
+      "num_comments": 0,
       "source": "Aviation Stack Exchange",
-      "created_utc": 1796916587
+      "created_utc": 1797187049
     },
     {
       "title": "Falsehoods programmers believe about aviation",
@@ -49,8 +49,8 @@
     {
       "title": "Are there FAA requirements for approach lighting spacing?",
       "url": "https://aviation.stackexchange.com/questions/116742/are-there-faa-requirements-for-approach-lighting-spacing",
-      "points": 7,
-      "num_comments": 1,
+      "points": 8,
+      "num_comments": 2,
       "source": "Aviation Stack Exchange",
       "created_utc": 1796843680
     },
@@ -65,8 +65,8 @@
     {
       "title": "Why do we still dial raw frequencies into our radios?",
       "url": "https://aviation.stackexchange.com/questions/116736/why-do-we-still-dial-raw-frequencies-into-our-radios",
-      "points": 0,
-      "num_comments": 4,
+      "points": 1,
+      "num_comments": 5,
       "source": "Aviation Stack Exchange",
       "created_utc": 1796509674
     }
